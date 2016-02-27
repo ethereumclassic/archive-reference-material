@@ -14,6 +14,7 @@ import (
 	"time"
 
 	"../rpc"
+	"../util"
 )
 
 type ProxyServer struct {
@@ -29,6 +30,7 @@ type ProxyServer struct {
 	blockStats      map[int64]float64
 	luckWindow      int64
 	luckLargeWindow int64
+	clientId        string
 }
 
 type Session struct {
@@ -197,6 +199,16 @@ func (cs *Session) handleMessage(s *ProxyServer, r *http.Request, req *JSONRpcRe
 	case "eth_submitHashrate":
 		reply := true
 		if s.config.Proxy.SubmitHashrate {
+			hashrate, _, _, _ := s.collectMinersStats()
+			encodedRHashRate := util.ToHex(hashrate * 1000)
+			marshaledHashRate, err := json.Marshal([]string{encodedRHashRate, s.clientId })
+			if err != nil {
+				log.Println("Unable to marshal params")
+				break
+			}
+			jsonHashRate := json.RawMessage(marshaledHashRate)
+			req.Params = &jsonHashRate
+//			log.Println("json ", string(marshaledHashRate))
 			reply = s.handleSubmitHashrate(cs, req)
 		}
 		cs.sendResult(req.Id, reply)

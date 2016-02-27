@@ -2,21 +2,13 @@ package util
 
 import (
 	"math/big"
-	"math/rand"
-	"strconv"
+	"crypto/rand"
 	"time"
 
 	"github.com/ethereum/go-ethereum/common"
 )
 
 var pow256 = common.BigPow(2, 256)
-
-func Random() string {
-	min := int64(100000000000000)
-	max := int64(999999999999999)
-	n := rand.Int63n(max-min+1) + min
-	return strconv.FormatInt(n, 10)
-}
 
 func MakeTimestamp() int64 {
 	return time.Now().UnixNano() / int64(time.Millisecond)
@@ -32,4 +24,15 @@ func MakeTargetHex(minerDifficulty float64) string {
 func TargetHexToDiff(targetHex string) *big.Int {
 	targetBytes := common.FromHex(targetHex)
 	return new(big.Int).Div(pow256, common.BytesToBig(targetBytes))
+}
+
+func ToHex(value int64) string {
+    bigInt := big.NewInt(value)
+    return common.ToHex(bigInt.Bytes())
+}
+
+func GenerateClientId() string {
+    random := make([]byte, 32)
+    rand.Read(random)
+    return common.ToHex(random)
 }
