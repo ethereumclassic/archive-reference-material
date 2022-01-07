@@ -32,6 +32,13 @@ BlockchainTestFillerTransaction::BlockchainTestFillerTransaction(spDataObjectMov
                 ETH_ERROR_MESSAGE("Parsing tx.nonce `auto` can't find tx.origin in nonce map!");
         }
 
+        // Translate secretKey to public key before parsing the transaction
+        if (rawData->count("secretKey") && !rawData->count("sender"))
+        {
+            spFH32 secret(new FH32("0x" + rawData->atKey("secretKey").asString()));
+            (*rawData)["sender"] = convertSecretToPublic(secret)->asString();
+        }
+
         (*rawData).removeKey("expectException");
         convertDecTransactionToHex(rawData);
         m_transaction = readTransaction(dataobject::move(rawData));
