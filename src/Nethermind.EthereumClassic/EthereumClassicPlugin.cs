@@ -14,6 +14,12 @@ using Nethermind.Consensus;
 using Nethermind.Consensus.Ethash;
 using Nethermind.Consensus.Rewards;
 using Nethermind.Core.Specs;
+using Nethermind.Crypto;
+using Nethermind.EthereumClassic.Config;
+using Nethermind.EthereumClassic.Mining;
+using Nethermind.JsonRpc.Modules;
+using Nethermind.KeyStore.Config;
+using Nethermind.Logging;
 using Nethermind.Specs.ChainSpecStyle;
 
 namespace Nethermind.EthereumClassic;
@@ -23,7 +29,10 @@ namespace Nethermind.EthereumClassic;
 /// Named "EthereumClassicPlugin" to ensure it loads AFTER EthashPlugin alphabetically,
 /// allowing its Autofac registrations to override EthashPlugin's IDifficultyCalculator and IEthash.
 /// </summary>
-public class EthereumClassicPlugin(ChainSpec chainSpec) : INethermindPlugin
+public class EthereumClassicPlugin(
+    ChainSpec chainSpec,
+    IEtcMiningConfig miningConfig,
+    IKeyStoreConfig keyStoreConfig) : INethermindPlugin
 {
     public string Name => "Etchash";
     public string Description => "Ethereum Classic Etchash Consensus (ECIP-1099)";
@@ -39,6 +48,17 @@ public class EthereumClassicPlugin(ChainSpec chainSpec) : INethermindPlugin
     {
         // Set gas token ticker to ETC for logging
         BlocksConfig.GasTokenTicker = "ETC";
+
+        // Validate BlockAuthorAccount when mining is enabled
+        if (miningConfig.Mode != EtcMiningMode.None)
+        {
+            if (string.IsNullOrWhiteSpace(keyStoreConfig.BlockAuthorAccount))
+            {
+                throw new InvalidOperationException(
+                    $"KeyStore.BlockAuthorAccount is required when EtcMining.Mode is {miningConfig.Mode}");
+            }
+        }
+
         return Task.CompletedTask;
     }
 
@@ -62,7 +82,8 @@ public class EthereumClassicPlugin(ChainSpec chainSpec) : INethermindPlugin
                 p.Ecip1017EraRounds,
                 p.DieHardTransition,
                 p.GothamTransition,
-                p.Ecip1041Transition);
+                p.Ecip1041Transition,
+                miningConfig.Mode);
         }
     }
 }
@@ -72,12 +93,13 @@ public class EthereumClassicModule(
     long ecip1017EraRounds,
     long? dieHardTransition,
     long? gothamTransition,
-    long? ecip1041Transition) : Module
+    long? ecip1041Transition,
+    EtcMiningMode miningMode) : Module
 {
     protected override void Load(ContainerBuilder builder)
     {
         // Override IEthash with Etchash implementation
-        builder.Register(ctx => new Etchash(ctx.Resolve<Logging.ILogManager>(), ecip1099Transition))
+        builder.Register(ctx => new Etchash(ctx.Resolve<ILogManager>(), ecip1099Transition))
             .As<IEthash>()
             .SingleInstance();
 
@@ -96,5 +118,28 @@ public class EthereumClassicModule(
         builder.Register(_ => new EtcRewardCalculator(ecip1017EraRounds))
             .As<IRewardCalculatorSource>()
             .SingleInstance();
+
+        // Register mining components based on mode
+        if (miningMode == EtcMiningMode.Remote)
+        {
+            // RemoteSealerClient for eth_getWork/eth_submitWork
+            builder.Register(ctx => new RemoteSealerClient(
+                    ctx.Resolve<IEthash>(),
+                    ecip1099Transition,
+                    ctx.Resolve<ILogManager>()))
+                .As<IRemoteSealerClient>()
+                .SingleInstance();
+
+            // RPC module for eth_getWork/eth_submitWork
+            builder.RegisterSingletonJsonRpcModule<IEtcMiningRpcModule, EtcMiningRpcModule>();
+
+            // Override EthashSealer with RemoteEtchashSealer
+            builder.Register(ctx => new RemoteEtchashSealer(
+                    ctx.Resolve<IRemoteSealerClient>(),
+                    ctx.Resolve<ISigner>(),
+                    ctx.Resolve<ILogManager>()))
+                .As<ISealer>()
+                .SingleInstance();
+        }
     }
 }
