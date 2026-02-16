@@ -141,5 +141,15 @@ public class EthereumClassicModule(
                 .As<ISealer>()
                 .SingleInstance();
         }
+        else if (miningMode == EtcMiningMode.Local)
+        {
+            // Override EthashSealer with LocalEtchashSealer for CPU mining
+            builder.Register(ctx => new LocalEtchashSealer(
+                    ctx.Resolve<IEthash>(),
+                    ctx.Resolve<ISigner>(),
+                    ctx.Resolve<ILogManager>()))
+                .As<ISealer>()
+                .SingleInstance();
+        }
     }
 }
