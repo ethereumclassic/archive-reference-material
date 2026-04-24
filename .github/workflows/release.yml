@@ -71,22 +71,14 @@ jobs:
           name: plugin
           path: plugin
 
-      - name: Get Nethermind release tag
-        id: nethermind
-        run: |
-          # Use the exact Nethermind version the plugin is built against, so the
-          # plugin's assembly references resolve at runtime in the shipped bundle.
-          TAG=$(grep -oP 'Include="Nethermind.ReferenceAssemblies" Version="\K[^"]+' Directory.Packages.props)
-          echo "tag=$TAG" >> $GITHUB_OUTPUT
-          echo "Nethermind release: $TAG"
-
       - name: Download Nethermind release
         env:
           GH_TOKEN: ${{ github.token }}
+          NETHERMIND_TAG: ${{ needs.build.outputs.nethermind_tag }}
         run: |
           PATTERN="*-${{ matrix.arch }}.zip"
-          echo "Downloading asset matching $PATTERN from ${{ env.NETHERMIND_REPO }} release ${{ steps.nethermind.outputs.tag }}"
-          gh release download ${{ steps.nethermind.outputs.tag }} \
+          echo "Downloading asset matching $PATTERN from ${{ env.NETHERMIND_REPO }} release $NETHERMIND_TAG"
+          gh release download "$NETHERMIND_TAG" \
             --repo ${{ env.NETHERMIND_REPO }} \
             --pattern "$PATTERN" \
             --output nethermind.zip
