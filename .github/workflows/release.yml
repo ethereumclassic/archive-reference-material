@@ -7,8 +7,12 @@ on:
         description: 'Plugin ref to build (tag/branch/SHA). Empty = the workflow''s triggering ref (default: main).'
         required: false
         default: ''
+      nethermind_repo:
+        description: 'Source repo for Nethermind binaries (e.g. diega/nethermind_etc for ETC patch builds prior to 1.37.0). Empty = NethermindEth/nethermind.'
+        required: false
+        default: ''
       nethermind_version:
-        description: 'Override upstream Nethermind version for the bundles (e.g. 1.36.2). Empty = derive from Directory.Packages.props.'
+        description: 'Override upstream Nethermind release tag for the bundles (e.g. 1.36.2 or v1.36.2-etc). Empty = derive from Directory.Packages.props.'
         required: false
         default: ''
       replace_existing:
@@ -16,9 +20,6 @@ on:
         type: boolean
         required: false
         default: false
-
-env:
-  NETHERMIND_REPO: NethermindEth/nethermind
 
 jobs:
   build:
@@ -100,11 +101,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           NETHERMIND_TAG: ${{ needs.build.outputs.nethermind_tag }}
+          # ETC needed two upstream-missing fixes through 1.36.x, distributed via the
+          # diega/nethermind_etc fork. For 1.37.0+ both fixes are upstream, so the
+          # default points at upstream and only historical rebuilds need the override.
+          NETHERMIND_REPO: ${{ inputs.nethermind_repo || 'NethermindEth/nethermind' }}
         run: |
           PATTERN="*-${{ matrix.arch }}.zip"
-          echo "Downloading asset matching $PATTERN from ${{ env.NETHERMIND_REPO }} release $NETHERMIND_TAG"
+          echo "Downloading asset matching $PATTERN from $NETHERMIND_REPO release $NETHERMIND_TAG"
           gh release download "$NETHERMIND_TAG" \
-            --repo ${{ env.NETHERMIND_REPO }} \
+            --repo "$NETHERMIND_REPO" \
             --pattern "$PATTERN" \
             --output nethermind.zip
 
