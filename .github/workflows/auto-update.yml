@@ -33,7 +33,12 @@ jobs:
           echo "new_version=$LATEST" >> $GITHUB_OUTPUT
           echo "current_version=$CURRENT" >> $GITHUB_OUTPUT
 
-          if [ "$LATEST" != "$CURRENT" ]; then
+          # Only proceed on a strict version upgrade. Upstream sometimes demotes a
+          # release to pre-release after we already bumped to it (the /releases/latest
+          # endpoint then returns the previous stable), and a `!=` check would
+          # interpret that as an update and try to downgrade.
+          HIGHER=$(printf '%s\n%s\n' "$CURRENT" "$LATEST" | sort -V | tail -n1)
+          if [ "$LATEST" != "$CURRENT" ] && [ "$HIGHER" = "$LATEST" ]; then
             # Verify the NuGet package actually exists before attempting update
             NUGET_STATUS=$(curl -s -o /dev/null -w "%{http_code}" \
               "https://api.nuget.org/v3-flatcontainer/nethermind.referenceassemblies/${LATEST}/nethermind.referenceassemblies.${LATEST}.nupkg")
@@ -44,6 +49,9 @@ jobs:
               echo "needs_update=false" >> $GITHUB_OUTPUT
               echo "Nethermind $LATEST released but NuGet package not yet available (HTTP $NUGET_STATUS). Skipping."
             fi
+          elif [ "$LATEST" != "$CURRENT" ]; then
+            echo "needs_update=false" >> $GITHUB_OUTPUT
+            echo "Latest stable is $LATEST but repo is on $CURRENT (likely upstream demoted a release to pre-release). Skipping to avoid downgrade."
           else
             echo "needs_update=false" >> $GITHUB_OUTPUT
             echo "Already up to date"
