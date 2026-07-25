@@ -1,0 +1,85 @@
+{
+  "title": "Consensus replay — re-execution progress",
+  "uid": "replay-progress",
+  "tags": ["replay", "era1"],
+  "timezone": "browser",
+  "schemaVersion": 39,
+  "refresh": "30s",
+  "time": { "from": "now-12h", "to": "now" },
+  "panels": [
+    {
+      "type": "timeseries",
+      "title": "Classic (mainnet) — block re-executed vs time",
+      "description": "One line per client re-executing the classic Era1 archive. Slope = re-execution speed.",
+      "datasource": "influxdb",
+      "gridPos": { "h": 12, "w": 24, "x": 0, "y": 0 },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "custom": { "drawStyle": "line", "lineWidth": 2, "fillOpacity": 5, "showPoints": "never" }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": { "displayMode": "table", "placement": "right", "calcs": ["lastNotNull", "max"] },
+        "tooltip": { "mode": "multi", "sort": "desc" }
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": "influxdb",
+          "query": "from(bucket: \"gethmetrics\") |> range(start: v.timeRangeStart, stop: v.timeRangeStop) |> filter(fn: (r) => r._measurement == \"replay\" and r.network == \"classic\" and r._field == \"block\" and r.client != \"test\") |> aggregateWindow(every: v.windowPeriod, fn: last, createEmpty: false) |> keep(columns: [\"_time\", \"_value\", \"client\"]) |> group(columns: [\"client\"])"
+        }
+      ]
+    },
+    {
+      "type": "timeseries",
+      "title": "Mordor (testnet) — block re-executed vs time",
+      "description": "One line per client re-executing the mordor Era1 archive. Slope = re-execution speed.",
+      "datasource": "influxdb",
+      "gridPos": { "h": 12, "w": 24, "x": 0, "y": 12 },
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "custom": { "drawStyle": "line", "lineWidth": 2, "fillOpacity": 5, "showPoints": "never" }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": { "displayMode": "table", "placement": "right", "calcs": ["lastNotNull", "max"] },
+        "tooltip": { "mode": "multi", "sort": "desc" }
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": "influxdb",
+          "query": "from(bucket: \"gethmetrics\") |> range(start: v.timeRangeStart, stop: v.timeRangeStop) |> filter(fn: (r) => r._measurement == \"replay\" and r.network == \"mordor\" and r._field == \"block\" and r.client != \"test\") |> aggregateWindow(every: v.windowPeriod, fn: last, createEmpty: false) |> keep(columns: [\"_time\", \"_value\", \"client\"]) |> group(columns: [\"client\"])"
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "title": "Net time per client (first → last event)",
+      "description": "Wall-clock between the first and last progress event of each replay, over a fixed 30-day window (independent of the dashboard time range). While a replay runs this is elapsed-so-far; once it finishes and self-destructs its last event is its final block, so this becomes the replay's net duration.",
+      "datasource": "influxdb",
+      "gridPos": { "h": 11, "w": 24, "x": 0, "y": 24 },
+      "fieldConfig": {
+        "defaults": { "unit": "s" },
+        "overrides": [
+          { "matcher": { "id": "byName", "options": "_value" }, "properties": [{ "id": "displayName", "value": "Net time" }] }
+        ]
+      },
+      "options": {
+        "showHeader": true,
+        "sortBy": [{ "displayName": "network", "desc": false }]
+      },
+      "targets": [
+        {
+          "refId": "A",
+          "datasource": "influxdb",
+          "query": "from(bucket: \"gethmetrics\") |> range(start: -30d) |> filter(fn: (r) => r._measurement == \"replay\" and r._field == \"block\" and r.client != \"test\") |> group(columns: [\"client\", \"network\"]) |> reduce(identity: {t0: 0, t1: 0}, fn: (r, accumulator) => ({t0: if accumulator.t0 == 0 then int(v: r._time) else accumulator.t0, t1: int(v: r._time)})) |> map(fn: (r) => ({network: r.network, client: r.client, _value: float(v: r.t1 - r.t0) / 1000000000.0})) |> group() |> sort(columns: [\"network\", \"client\"])"
+        }
+      ]
+    }
+  ]
+}
