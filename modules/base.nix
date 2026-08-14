@@ -33,7 +33,11 @@
   ];
 
   # ── Network ───────────────────────────────────────────────────────────────────
-  # DO provides the public IP via DHCP. The hostname is set per-host.
+  # A default for plain KVM hosts; the hostname is set per-host. It is NOT right on
+  # DigitalOcean, which delivers the address through its config drive rather than DHCP — a box
+  # left on this default installs cleanly and then never comes back. hosts/replay and
+  # hosts/devnet turn it off and let cloud-init read the metadata; do the same on your own DO
+  # hosts (see docs/deploying-a-node.md).
   networking.useDHCP = lib.mkDefault true;
 
   # ── Users ────────────────────────────────────────────────────────────────────
