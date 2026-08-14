@@ -20,6 +20,10 @@ The template pins this flake and calls the factory with your own client ref / ch
 archive endpoint. Run parameters (block ranges, credentials, keys) stay runtime (`--extra-files`),
 never a commit. See `nixosConfigurations.example-{replay,devnet}` for a worked call.
 
+Putting a client on a standing machine instead of an experiment box: see
+[docs/deploying-a-node.md](docs/deploying-a-node.md) for the two-pass install a source-built
+client needs, and for seeding a new node from another node's chain.
+
 ## Outputs
 
 - `lib.{mkReplay,mkDevnet}`
