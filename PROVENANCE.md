@@ -25,6 +25,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `besu-eth/besu` | [`provenance/besu-eth/besu.md`](provenance/besu-eth/besu.md) | `besu-eth/besu-etc/` |
 | `ETCCooperative/etc-nix` | [`provenance/ETCCooperative/etc-nix.md`](provenance/ETCCooperative/etc-nix.md) | `ETCCooperative/etc-nix/`, `ETCCooperative/etc-nix-coregeth-src-proxyvendor/` |
 | `ETCCooperative/nethermind-etc-plugin` | [`provenance/ETCCooperative/nethermind-etc-plugin.md`](provenance/ETCCooperative/nethermind-etc-plugin.md) | `ETCCooperative/nethermind-etc-plugin/` |
+| `ETCDEVTeam/ecip1041test` | [`provenance/ETCDEVTeam/ecip1041test.md`](provenance/ETCDEVTeam/ecip1041test.md) | `ETCDEVTeam/ecip1041test/` |
 | `etclabscore/ancient-store-s3` | [`provenance/etclabscore/ancient-store-s3.md`](provenance/etclabscore/ancient-store-s3.md) | `etclabscore/ancient-store-s3/` |
 | `etclabscore/classic-geth-supervisor.sh` | [`provenance/etclabscore/classic-geth-supervisor.sh.md`](provenance/etclabscore/classic-geth-supervisor.sh.md) | `etclabscore/classic-geth-supervisor.sh/` |
 | `etclabscore/core-geth` | [`provenance/etclabscore/core-geth.md`](provenance/etclabscore/core-geth.md) | `etclabscore/core-geth/` |
