@@ -1,5 +1,5 @@
 # Secrets and credentials. These patterns guard this repository's own small
-# surface (the root documents, .github/, .claude/) against accident; nothing
+# surface, every file outside the vendored trees, against accident; nothing
 # authored here should ever hold a credential.
 #
 # The vendored trees under <org>/<repo>/ are upstream bytes, and some of them

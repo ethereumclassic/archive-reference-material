@@ -1,9 +1,9 @@
 # archive-reference-material
 
-**Frozen. Do not edit anything here.** Preserved copies of Ethereum Classic material that upstreams
-have deprecated, deleted, or will. **Nothing here is maintained, corrected, or relabeled by this
-repository.** It is the historical record, and its value is that it is exactly what upstream
-published.
+**The archived material is frozen. Do not edit it.** Preserved copies of Ethereum Classic material
+that upstreams have deprecated, deleted, or will. **None of it is maintained, corrected, or
+relabeled by this repository.** It is the historical record, and its value is that it is exactly
+what upstream published. The documents that describe it, this one among them, are kept current.
 
 Each entry is a whole upstream repository with its full history, merged under `<org>/<repo>/`
 without squashing, so every upstream commit keeps its original hash and stays reachable from

@@ -99,5 +99,6 @@ that is the disappearance this extraction exists to survive, not a defect here.
 
 ## Frozen
 
-Nothing under this prefix is edited, reformatted, or corrected, including the two documents and
-including anything in them that later proved wrong. See `AGENTS.md`.
+Nothing archived under this prefix is edited, reformatted, or corrected, the two documents
+included, nor anything in them that later proved wrong. This file, which records the extraction,
+is kept accurate. See `AGENTS.md`.

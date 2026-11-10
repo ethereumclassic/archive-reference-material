@@ -15,9 +15,9 @@ present throughout and needs no such record; this chain does.
 **Read `README.md`, `PROVENANCE.md` and `EXTRACTION-historic-clients.md` first, and the record of
 any repository you work on, `provenance/<org>/<repo>.md`, which `PROVENANCE.md` indexes.** They
 carry the postures, per-entry refs and known defects, and this file cites them rather than
-restating their content. `meowsbits/EXTRACTION.md` is a fourth authored document, sitting inside
-the otherwise vendored `meowsbits/` directory. It records the gists and documents extracted there
-and is frozen like the root documents.
+restating their content. Each `<org>/EXTRACTION.md`, such as `meowsbits/EXTRACTION.md` inside the
+otherwise vendored `meowsbits/` directory, is an authored record of the extractions in that directory,
+and a working document like the root documents.
 
 `.gitmodules` maps gitlinks that live *inside* several vendored trees. Each vendored repository
 carries its own `.gitmodules`, which git does not read at any depth but the repository root, so
@@ -94,10 +94,9 @@ forks and caches that already hold the old history.
 ## No package manifest, no build, no test, no lint
 
 There is no `package.json`, `build.sbt`, `Cargo.toml`, `go.mod` or `pyproject.toml` at this
-repository's own root, and no lockfile of any ecosystem. This repository is Markdown (the root
-documents and this wiring), one frozen data file (`.gitmodules`), and the vendored organization
-directories. **Do not invent a call to a build, test or lint command for this repository's own
-tree.** None exists here to run.
+repository's own root, and no lockfile of any ecosystem. Outside the archived trees it holds documents
+and configuration, and no code. **Do not invent a call to a build, test or lint command for this
+repository's own files.** None exists here to run.
 
 The vendored trees carry their own build files (Gradle, Makefiles, Cargo manifests, Go modules and
 so on), because they are complete, real upstream repositories. **None of them is ever built,
@@ -106,32 +105,23 @@ not executed.
 
 ## The freeze rule
 
-**Nothing under any vendored prefix is edited, reformatted, reorganized or added to.** `README.md`
-states why: a corrected mirror cannot be compared against what upstream published, which is the
-only reason to keep a copy of a dead corpus. Parts of this material are wrong and stay wrong; see
-the records' documented defects, `etclabscore/tests`' fork-label substitution among them. Fix
-nothing here. A correction belongs in a suite built outside this repository from this material as
-source, never in an edit made in place.
+**The freeze covers the archived material: every vendored and extracted tree.** Nothing under a
+vendored prefix is edited, reformatted, reorganized or added to. `README.md` states why: a
+corrected mirror cannot be compared against what upstream published, which is the only reason to
+keep a copy of a dead corpus. Parts of this material are wrong and stay wrong; see the records'
+documented defects, `etclabscore/tests`' fork-label substitution among them. Fix nothing there. A
+correction belongs in a suite built outside this repository from this material as source, never in
+an edit made in place.
 
-The same freeze reaches files that are not vendored bytes but are still not a later session's to
-rewrite: `README.md`, `EXTRACTION-historic-clients.md`, `meowsbits/EXTRACTION.md` and
-`.gitmodules`. A later session that finds something that looks wrong in them reports it rather
-than changing it.
-
-**Editing an existing entry and appending a new one are different acts, and only the first is
-frozen.** Recording new material in its repository's record under `provenance/` (a new file for a
-new repository), with a row in `PROVENANCE.md`'s index, and in `NOTICE` is how an addition is
-recorded, not a violation of the rule above: "adding to the archive is expected" means nothing if
-the record of what was added cannot grow. Add; never revise or remove what is already there. Prove
-it afterward rather than asserting it: against the last commit, no line of those files may be
-changed or removed, which leaves every previously committed line byte-identical and in order:
-
-```sh
-git diff --numstat HEAD -- PROVENANCE.md NOTICE provenance/    # the second column must be 0 on every line
-```
-
-A new entry that brings gitlinks also appends their mappings to `.gitmodules`, and that is the one
-change the map takes.
+**Every other file is this repository's own, and is not frozen.** The archived trees are the
+directories one level inside each organization directory, `<org>/<name>/`, an organization directory
+being one named for the account or organization its trees came from. Nothing is ever added inside an
+archived tree, so the boundary does not move. Every file outside the archived trees, each organization
+directory's own `EXTRACTION.md` included, describes the frozen material and how to use it. Keep them
+accurate: correct them in place when they are wrong, stating what is true rather than recording what
+was wrong, and extend them as material is added. A new entry adds its record under `provenance/` (a
+new file, and an index row in `PROVENANCE.md`, for a new repository), its `NOTICE` record, and the
+`.gitmodules` mappings its gitlinks need.
 
 **Two repositories are named core-geth, and only one of them is here. Read the organization,
 never the bare name.**
@@ -328,8 +318,8 @@ everything held here was already public upstream.
 
 ## License and NOTICE
 
-`LICENSE` (Apache-2.0) covers this repository's own authored material: the root documents,
-`meowsbits/EXTRACTION.md`, and this wiring. It does **not** relicense anything vendored. `NOTICE`
+`LICENSE` (Apache-2.0) covers this repository's own files, every file outside the archived trees
+("The freeze rule"). It does **not** relicense anything vendored. `NOTICE`
 inventories every vendored and extracted tree's actual upstream license, read from that tree's own
 license file, for a history-only ref from its license file at the ref's commit, or for an
 extraction from its upstream's license file at the extraction ref. Several
@@ -380,12 +370,8 @@ pin, never as part of an entry.
 - **Every vendored prefix**: frozen. No edits, no reformatting, no reorganizing, no new files inside
   an existing vendored repository's own tree. `git ls-tree -d --name-only HEAD` lists the
   organization directories.
-- **`README.md`, `EXTRACTION-historic-clients.md`, `meowsbits/EXTRACTION.md`, `.gitmodules`**: this
-  repository's own authored documents and hand-maintained gitlink map, frozen the same as the
-  vendored bytes they describe. `.gitmodules` takes the mappings a new entry brings, nothing else.
-- **`PROVENANCE.md`, the records under `provenance/`, `NOTICE`**: existing text is frozen;
-  **adding a record for newly added material is expected** and is how an addition is recorded,
-  with an index row in `PROVENANCE.md` for a new repository. See "The freeze rule" for the proof.
+- **Every file outside the archived trees**: this repository's own and not frozen, kept accurate
+  and extended as material is added; see "The freeze rule".
 - **`main`'s history**: never rewritten once pushed, and never force-pushed.
 - **Any tag**: none is kept here. Do not create one, and never run `git push --tags`.
 - **`ethereumclassic/core-geth`**: deliberately absent until it is actually deprecated.
@@ -411,6 +397,6 @@ LICENSE, NOTICE                  this repository's own license, and the full ven
 .gitignore                       house baseline; covers .local/ and secret-shaped paths
 .github/copilot-instructions.md  the same context, for Copilot
 .claude/                         Claude Code settings: an accident guard for these boundaries
-<org>/<repo>/                    the vendored and extracted trees, frozen; meowsbits/ also carries
-                                 EXTRACTION.md and the extracted gists and documents
+<org>/<repo>/                    the vendored and extracted trees, frozen
+<org>/EXTRACTION.md              the record of the extractions in that directory
 ```

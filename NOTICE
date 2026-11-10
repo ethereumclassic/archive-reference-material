@@ -13,14 +13,13 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
-The Apache-2.0 license above covers this project's own material: the root
-documentation (README.md, PROVENANCE.md, EXTRACTION-historic-clients.md),
-meowsbits/EXTRACTION.md, and this repository's wiring (AGENTS.md, CLAUDE.md,
-this NOTICE, and the .github/.claude configuration). It does NOT relicense
-anything vendored below -- every vendored and extracted tree keeps the
-license and copyright its own upstream published it under, per README.md's
-"frozen means frozen" posture.
-Nothing under a vendored prefix has been relicensed, relabeled, or altered.
+The Apache-2.0 license above covers this project's own material: every file
+outside the vendored and extracted trees, which are the directories one level
+inside each organization directory. It does NOT relicense anything vendored
+below -- every vendored and extracted tree keeps the license and copyright
+its own upstream published it under, per README.md's "frozen means frozen"
+posture. Nothing under a vendored prefix has been relicensed, relabeled, or
+altered.
 
 ================================================================================
 VENDORED CLIENT LINEAGE AND TEST CORPORA
@@ -376,7 +375,8 @@ yusufpapurcu/wmi
 Extractions (a subset of files, not the whole repository -- no root
 LICENSE/COPYING file exists inside these trees, so the license below is read
 from the same upstream's own license file at the extraction's source ref, per
-EXTRACTION-historic-clients.md and meowsbits/EXTRACTION.md)
+EXTRACTION-historic-clients.md and each organization directory's
+EXTRACTION.md)
 --------------------------------------------------------------------------------
 
 openethereum/openethereum

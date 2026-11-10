@@ -63,15 +63,15 @@ repository, is held frozen at the commit its successor was created from.
 
 ## The freeze rule
 
-- Nothing under a vendored prefix is edited, reformatted, re-linted, modernized or
-  corrected. A defect is a fact about what upstream published; answer it in a
-  suite built outside this repository, never here.
-- `README.md`, `EXTRACTION-historic-clients.md`, `meowsbits/EXTRACTION.md` and
-  `.gitmodules` are frozen too. The records under `provenance/`, `PROVENANCE.md`
-  and `NOTICE` are add-only: add a record for new material, and a new repository's
-  row to `PROVENANCE.md`'s index; never revise or remove a line. Against the last
-  commit, `git diff --numstat HEAD -- PROVENANCE.md NOTICE provenance/` must show 0
-  removed lines.
+- The freeze covers the archived material: nothing under a vendored prefix is
+  edited, reformatted, re-linted, modernized or corrected. A defect is a fact about
+  what upstream published; answer it in a suite built outside this repository,
+  never here.
+- The archived trees are the directories one level inside each organization
+  directory, `<org>/<name>/`. Every other file, each organization directory's
+  own `EXTRACTION.md` included, is this repository's own and is not frozen: keep
+  it accurate, correct it in place when it is wrong, and add a record (and a new
+  repository's row in `PROVENANCE.md`'s index) for new material.
 - Verify by tree hash, never by diff: `git rev-parse '<ref>^{tree}'` must equal
   `git rev-parse 'HEAD:<org>/<repo>'`. A diff across a subtree prefix reports every
   file as added and proves nothing. A history-only merge has its first parent's

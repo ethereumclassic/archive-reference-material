@@ -86,7 +86,7 @@ them for a later upgrade would be citing an absence.
 the parts implementing these proposals, no networking, no database layer. Those are Ethereum's and
 survive elsewhere.
 
-## Frozen, like everything in this repository
+## Frozen, like all the archived material here
 
 Not maintained, not corrected, not reorganized. If one of these specifications turns out to
 disagree with the production client, that disagreement is a finding to record in whatever suite
