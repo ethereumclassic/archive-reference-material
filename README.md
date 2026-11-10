@@ -60,10 +60,9 @@ would erase the boundary the entry exists to record.
 Parts of this material are **wrong**, and they stay wrong.
 
 The clearest case: `etclabscore`'s Ethereum Classic fork labels were produced by a text
-substitution over Ethereum fixtures, and a rename does not change the EIP set inside a fixture.
-Some labels overclaim. One rewrite mapped Ethereum's proof-of-stake transition onto a
-proof-of-work upgrade, so fixtures carrying `difficulty: 0x00` sit under an Ethereum Classic
-label, asserting that a difficulty-zero block is valid, which on this network it is not.
+substitution over Ethereum fixtures, which an Ethereum Classic client then filled again. The
+substitution left gaps: no filled test carries a label for Spiral (ECIP-1109), and some files
+still carry Ethereum's own `Merge` and `Shanghai` labels.
 
 **Do not fix them here.** A corrected mirror is no longer a mirror: it cannot be compared against
 what upstream published, which is the only reason to keep a copy of a dead corpus. The defects

@@ -51,23 +51,23 @@ review.
 
 Gaps and inherited mistakes are answered outside this repository, never by editing these files.
 
-### Known defects, measured 2026-08-21 — preserved as published, NOT corrected
+### Known defects — preserved as published, NOT corrected
 
-The ETC fork labels were produced by a text substitution (`makeetc.sh`) over Ethereum fixtures.
-**Renaming a label does not change the EIP bundle inside the fixture.**
+The ETC fork labels were produced by a text substitution (`makeetc.sh`) over Ethereum fixtures,
+and an Ethereum Classic client then filled the fixtures again under its rules for each label. The
+expected values are that client's output, so they show the client unchanged, not that it is right.
 
-| label | files | derived from | sound? |
-|---|---:|---|---|
-| `ETC_Phoenix` | 7,469 | Istanbul | yes, equivalent bundle |
-| `ETC_Magneto` | 5,301 | Berlin | yes, the client calls it equivalent |
-| `ETC_Agharta` | 96 | Constantinople+Fix | probably |
-| `ETC_Atlantis` | 90 | Byzantium | **no**, bundle divergence |
-| `ETC_Mystique` | 5,496 | London | **no**, bundle divergence |
-| `ETC_Spiral` | ~0 | — | **absent**: current mainnet has no coverage |
+| label | filled test files | renamed from |
+|---|---:|---|
+| `ETC_Phoenix` | 4,845 | Istanbul |
+| `ETC_Magneto` | 4,895 | Berlin |
+| `ETC_Agharta` | 33 | Constantinople, ConstantinopleFix |
+| `ETC_Atlantis` | 25 | Byzantium |
+| `ETC_Mystique` | 5,176 | London, Merge |
+| `ETC_Spiral` | 0 | Shanghai |
 
-The sharpest defect: `Merge` was renamed onto `ETC_Mystique` at scale, and Merge-labeled blocks
-carry proof-of-stake semantics: `difficulty: 0x00`, zeroed `mixHash`, zero `nonce`. **Those
-fixtures assert that a difficulty-0 block is valid. On a proof-of-work chain it is not.**
+**`ETC_Spiral` labels no filled test**, so Spiral (ECIP-1109) has no coverage here. Some files
+still carry Ethereum's own labels, `Merge` and `Shanghai` among them.
 
 Read rule sets from the production client, never from a rendered specification.
 
