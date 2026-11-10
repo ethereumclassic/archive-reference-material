@@ -379,6 +379,14 @@ EXTRACTION-historic-clients.md and each organization directory's
 EXTRACTION.md)
 --------------------------------------------------------------------------------
 
+ethereum/tests (EIPTests, src/EIPTestsFiller, PoWTests, DifficultyTests,
+src/DifficultyTestsFiller)
+  License:    MIT
+  Copyright:  Copyright 2014-2025 Ethereum Foundation
+  Read from:  LICENSE at 8b20506d6076 and at c67e485ff8, the extraction's
+              source commits: the same blob at both,
+              8433e6f87c909d20b61eb8e3c3c217e12cb7d71b
+
 openethereum/openethereum
   License:    GPL-3.0-or-later ("... or (at your option) any later version",
               confirmed in source at the frozen ref)
@@ -523,3 +531,9 @@ etclabscore/tests: the commits held by hash, which no ref holds
               65f52d6f57b0ec2759930e9f4d3ec6a803d30bcf.
   Copyright:  Copyright 2014 Ethereum Foundation
   Read from:  LICENSE at each commit
+
+ethereum/tests: develop, held as history only
+  License:    MIT. LICENSE at c67e485ff8 is the same blob the extraction
+              above reads, 8433e6f87c909d20b61eb8e3c3c217e12cb7d71b.
+  Copyright:  Copyright 2014-2025 Ethereum Foundation
+  Read from:  LICENSE at c67e485ff8

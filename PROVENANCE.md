@@ -3,9 +3,10 @@
 Every corpus here is copied and held by this repository because losing its upstream would lose
 something Ethereum Classic depends on. Each group below states its own ground.
 
-**Two postures, chosen by what would be lost if the upstream vanished tomorrow:** a full vendor,
-the whole repository with its history, or an extraction of named files.
-`EXTRACTION-historic-clients.md` and `meowsbits/EXTRACTION.md` record the extractions.
+**Each entry takes one of the forms `AGENTS.md`'s "Layout" sets, chosen by what would be lost if the
+upstream vanished tomorrow:** a full vendor, the whole repository with every ref; part of a repository,
+extracted beside the history of its source commit; or an extraction of named files that are not a
+repository. `EXTRACTION-historic-clients.md` and each `<org>/EXTRACTION.md` record the extractions.
 
 **How the tables are measured.** `contents` counts the entries of the tree at the frozen ref,
 gitlinks included, and sums the sizes of its blobs; `commits` counts the history reachable from
@@ -47,6 +48,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `etclabscore/sig.tools` | [`provenance/etclabscore/sig.tools.md`](provenance/etclabscore/sig.tools.md) | `etclabscore/sig.tools/` |
 | `etclabscore/tests` | [`provenance/etclabscore/tests.md`](provenance/etclabscore/tests.md) | `etclabscore/tests/`, `etclabscore/tests-etcversion_filled/` |
 | `etclabscore/tests-etc` | [`provenance/etclabscore/tests-etc.md`](provenance/etclabscore/tests-etc.md) | `etclabscore/tests-etc/` |
+| `ethereum/tests` | [`provenance/ethereum/tests.md`](provenance/ethereum/tests.md) | `ethereum/tests/`, an extraction |
 | `ethereumproject/go-ethereum` | [`provenance/ethereumproject/go-ethereum.md`](provenance/ethereumproject/go-ethereum.md) | `ethereumproject/go-ethereum/` |
 | `ethereumproject/parity` | [`provenance/ethereumproject/parity.md`](provenance/ethereumproject/parity.md) | `ethereumproject/parity/` |
 | `ethereumproject/tests` | [`provenance/ethereumproject/tests.md`](provenance/ethereumproject/tests.md) | `ethereumproject/tests/` |
