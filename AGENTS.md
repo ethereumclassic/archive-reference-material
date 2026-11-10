@@ -32,6 +32,15 @@ untampered only when both hold; that is the owner's decision of 2026-10-28. A re
 tag, or a pull request's head (`refs/pull/<n>/head`). GitHub's `refs/pull/<n>/merge` is a test merge
 GitHub generates, not history, and is not kept.
 
+**Four forms, chosen by what the material is** (the owner's standard, 2026-11-10):
+
+| The material | How it is held |
+|---|---|
+| a whole repository relevant to Ethereum Classic | a folder at one ref, and every other ref as a history-only merge, as below |
+| part of a repository: only that part is Ethereum Classic material, or it was deleted upstream | an extraction of the part, checked by tree hash against its source commit, and a history-only merge of each source commit |
+| material that is not a repository, such as gists and unlisted documents | an extraction, with each file's revision recorded |
+| a repository's other refs, and a commit no ref holds that a consumer pins or a held tree names | a history-only merge, as below |
+
 - **The folder** is a `git subtree add` without `--squash`, under `<org>/<repo>/`. The merge's
   second parent is the upstream commit itself, with its original hash, author and date, and the
   merge message carries `git-subtree-dir` and `git-subtree-split` trailers naming the prefix and
@@ -77,8 +86,8 @@ hold a second ref of a repository that already has a folder, and are frozen like
 `ETCCooperative/etc-nix-coregeth-src-proxyvendor/`. A missing ref is added by the same assessment as
 a new entry, ref by ref. The rule never reaches past the boundary an entry is frozen at: nothing
 later than `etclabscore/core-geth`'s boundary commit (below), or than the organization-era state the
-`ETCCooperative` entries hold, is added. The extractions keep no upstream commit, so the rule does
-not apply to them.
+`ETCCooperative` entries hold, is added. The extractions made before 2026-11-10,
+`openethereum/openethereum` and the `meowsbits/` gists and documents, keep no upstream commit.
 
 Three consequences follow, and each is deliberate:
 
@@ -219,7 +228,9 @@ commit `main` does not already reach:
 corpus with `read-tree`, which no ignore pattern reaches, so a vendored tree always arrives whole.
 An extraction is copied in and staged with `git add`, which silently drops any file an ignore
 pattern matches. Verify an extraction against its source in both directions before committing it:
-every file here equals its source, and every source file is here. `meowsbits/EXTRACTION.md`
+every file here equals its source, and every source file is here. Where the source is a commit's tree,
+read it in under its prefix instead (`git read-tree --prefix=<path>/ -u <commit>:<directory>`), which no
+ignore pattern reaches, and its tree hash is the proof in both directions. `meowsbits/EXTRACTION.md`
 records the case that made this rule.
 
 ### Check blob sizes by hand before adding a corpus

@@ -50,9 +50,17 @@ repository, is held frozen at the commit its successor was created from.
   `ETCCooperative/etc-nix-coregeth-src-proxyvendor/` are second folders, frozen.
   Nothing is added past the boundary `etclabscore/core-geth` or the
   `ETCCooperative` entries are frozen at.
-- A few entries are extractions instead, a named subset of files:
-  `openethereum/openethereum`, and the gists and documents under `meowsbits/`, each
-  recorded in an `EXTRACTION` document. They keep no upstream commit.
+- Four forms, chosen by what the material is (the owner's standard, 2026-11-10): a
+  whole repository relevant to Ethereum Classic is a folder plus every other ref as a
+  history-only merge; part of a repository (only that part is Ethereum Classic
+  material, or it was deleted upstream) is an extraction of the part, checked by
+  tree hash, plus a history-only merge of each source commit; material that is not a
+  repository is an extraction with each file's revision recorded; a repository's
+  other refs, and a commit no ref holds that is pinned or named, are history-only
+  merges.
+- Extractions are recorded in `EXTRACTION` documents. Those made before 2026-11-10,
+  `openethereum/openethereum` and the gists and documents under `meowsbits/`, keep no
+  upstream commit.
 - Every upstream commit of every ref kept is reachable from `main`, so a consumer
   can pin one by Go pseudo-version or submodule gitlink. `PROVENANCE.md` carries
   the `replace` and `go.sum` lines, and the cost: a clone fetches every entry's
