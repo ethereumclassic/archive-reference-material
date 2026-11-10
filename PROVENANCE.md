@@ -51,6 +51,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `etclabscore/tests` | [`provenance/etclabscore/tests.md`](provenance/etclabscore/tests.md) | `etclabscore/tests/`, `etclabscore/tests-etcversion_filled/` |
 | `etclabscore/tests-etc` | [`provenance/etclabscore/tests-etc.md`](provenance/etclabscore/tests-etc.md) | `etclabscore/tests-etc/` |
 | `ethereum/tests` | [`provenance/ethereum/tests.md`](provenance/ethereum/tests.md) | `ethereum/tests/`, an extraction |
+| `ethereumproject/ecip1017test` | [`provenance/ethereumproject/ecip1017test.md`](provenance/ethereumproject/ecip1017test.md) | `ethereumproject/ecip1017test/` |
 | `ethereumproject/go-ethereum` | [`provenance/ethereumproject/go-ethereum.md`](provenance/ethereumproject/go-ethereum.md) | `ethereumproject/go-ethereum/` |
 | `ethereumproject/parity` | [`provenance/ethereumproject/parity.md`](provenance/ethereumproject/parity.md) | `ethereumproject/parity/` |
 | `ethereumproject/tests` | [`provenance/ethereumproject/tests.md`](provenance/ethereumproject/tests.md) | `ethereumproject/tests/` |
