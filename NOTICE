@@ -532,6 +532,26 @@ etclabscore/tests: the commits held by hash, which no ref holds
   Copyright:  Copyright 2014 Ethereum Foundation
   Read from:  LICENSE at each commit
 
+================================================================================
+KEPT 2026-11-10
+================================================================================
+
+Read the same way as the entries above: a folder from its own tree, and a
+ref held as history at that ref's own commit. Each repository's record under
+provenance/ lists its refs.
+
+etclabscore/legacytests
+  License:    MIT
+  Copyright:  Copyright 2014 Ethereum Foundation
+  Read from:  etclabscore/legacytests/LICENSE
+
+etclabscore/legacytests: the refs held as history only
+  License:    MIT. LICENSE at each of these refs' commits is the same blob
+              as etclabscore/legacytests/LICENSE,
+              65f52d6f57b0ec2759930e9f4d3ec6a803d30bcf.
+  Copyright:  Copyright 2014 Ethereum Foundation
+  Read from:  LICENSE at each ref's commit
+
 ethereum/tests: develop, held as history only
   License:    MIT. LICENSE at c67e485ff8 is the same blob the extraction
               above reads, 8433e6f87c909d20b61eb8e3c3c217e12cb7d71b.

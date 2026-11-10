@@ -42,6 +42,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `etclabscore/jade-desktop` | [`provenance/etclabscore/jade-desktop.md`](provenance/etclabscore/jade-desktop.md) | `etclabscore/jade-desktop/` |
 | `etclabscore/jade-rs` | [`provenance/etclabscore/jade-rs.md`](provenance/etclabscore/jade-rs.md) | `etclabscore/jade-rs/` |
 | `etclabscore/jade-signer-rpc` | [`provenance/etclabscore/jade-signer-rpc.md`](provenance/etclabscore/jade-signer-rpc.md) | `etclabscore/jade-signer-rpc/` |
+| `etclabscore/legacytests` | [`provenance/etclabscore/legacytests.md`](provenance/etclabscore/legacytests.md) | `etclabscore/legacytests/` |
 | `etclabscore/rpcflow-meta-schema` | [`provenance/etclabscore/rpcflow-meta-schema.md`](provenance/etclabscore/rpcflow-meta-schema.md) | `etclabscore/rpcflow-meta-schema/` |
 | `etclabscore/signatory` | [`provenance/etclabscore/signatory.md`](provenance/etclabscore/signatory.md) | `etclabscore/signatory/` |
 | `etclabscore/signatory-core` | [`provenance/etclabscore/signatory-core.md`](provenance/etclabscore/signatory-core.md) | `etclabscore/signatory-core/` |

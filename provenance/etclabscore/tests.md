@@ -295,11 +295,14 @@ That text, with its final newline, is the whole object: `git hash-object -t tag`
 `78dbc3046acda4e517fd900301820172b99baff6`, and with `-w` writes the object itself. The tagger's time
 is 2014-10-09 18:16:19 +0200.
 
-**Gitlinks.** The refs from 2022-08 on carry a `LegacyTests` gitlink, as the folders do, and this
-archive holds none of the commits they point at, as for the folders. The five `core-geth-generate-*`
-refs of 2022-08 and 2022-09 point at branch tips of `etclabscore/legacytests`, a fork of
-`ethereum/legacytests`, that are not in `ethereum/legacytests`' `master` (read 2026-10-28). No gitlink
-reaches `main`'s tip, so `.gitmodules` takes no mapping.
+**Gitlinks.** The refs from 2022-08 on carry a `LegacyTests` gitlink, as the folders do. The five
+`core-geth-generate-*` refs of 2022-08 and 2022-09 point at branch tips of `etclabscore/legacytests`, a
+fork of `ethereum/legacytests`, that are not in `ethereum/legacytests`' `master` (read 2026-10-28);
+`etcversion-develop`, pull request 5's head and `fill-t8ntool-etc` point at `0f499c24f8`, as the
+folders do. All of those resolve here, through `etclabscore/legacytests`' entry
+(`provenance/etclabscore/legacytests.md`). `etcversion_filled-shanghai`'s points at `97de5bce3a`, a
+commit of `ethereum/legacytests`' `master` that this archive does not hold. No gitlink reaches `main`'s
+tip, so `.gitmodules` takes no mapping.
 
 Swept for blobs over 100 MiB across the whole history of these refs before landing: **0**, with the
 sweep calibrated at 1 MiB, which returns 2,332. The largest blob in those histories is
