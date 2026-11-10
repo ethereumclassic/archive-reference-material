@@ -35,6 +35,9 @@ repository, is held frozen at the commit its successor was created from.
   second parent is that commit and its tree is its first parent's, so it adds no
   folder and changes no file. Its message carries `history-only-*` trailers, never
   `git-subtree-*` ones. A ref whose commit `main` already reaches gets no merge.
+  A ref that is not the repository's own work, such as a pull request from an
+  account with no other part in the project adding a stock template, is left out
+  on the owner's word (2026-11-10), and the record lists it as not kept, and why.
   Each repository's record, `provenance/<org>/<repo>.md`, lists every ref by name
   and commit, and how each is kept; `PROVENANCE.md` is the overview and its index.
 - A commit no ref holds, which a consumer's history pins or a tree held here
@@ -91,14 +94,16 @@ repository, is held frozen at the commit its successor was created from.
 ## Adding an entry
 
 Assess the source first, one source at a time, and propose it to the owner before
-importing anything. Never bulk import. List every ref with `git ls-remote`. Fetch
-with `--no-tags`, confirm each commit against the upstream's own `git ls-remote`,
-check that no blob in its history exceeds GitHub's 100 MiB limit (calibrating the
-check so it can report a hit), run `git subtree add` without `--squash` for the
-folder's ref and `git merge -s ours --no-ff` for each other ref `main` does not
-already reach, verify by tree hash, map any gitlinks the folder brings in
-`.gitmodules`, and add its record under `provenance/` (with an index row in
-`PROVENANCE.md` for a new repository) and its `NOTICE` record.
+importing anything. Never bulk import. List every ref with `git ls-remote`, say
+what each adds, and name any that is not the repository's own work with the
+recommendation to leave it out. Fetch with `--no-tags`, confirm each commit
+against the upstream's own `git ls-remote`, check that no blob in its history
+exceeds GitHub's 100 MiB limit (calibrating the check so it can report a hit),
+run `git subtree add` without `--squash` for the folder's ref and
+`git merge -s ours --no-ff` for each other ref `main` does not already reach,
+verify by tree hash, map any gitlinks the folder brings in `.gitmodules`, and add
+its record under `provenance/` (with an index row in `PROVENANCE.md` for a new
+repository) and its `NOTICE` record.
 
 An extraction is staged with `git add`, which silently drops any file an ignore
 pattern matches. Verify an extraction against its source in both directions

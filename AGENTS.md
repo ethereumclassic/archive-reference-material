@@ -54,6 +54,10 @@ GitHub generates, not history, and is not kept.
   ref.
 - **A ref whose commit `main` already reaches gets no merge of its own:** one in the history of a ref
   already kept, or at the same commit as another ref.
+- **A ref that is not the repository's own work is left out, on the owner's word** (2026-11-10). Every
+  ref is reviewed before an import. One that adds nothing of the repository's subject, such as a pull
+  request from an account with no other part in the project adding a stock template, is named to the
+  owner with the recommendation to leave it out. The repository's record lists it as not kept, and why.
 - **A commit no ref holds is kept the same way, when a consumer's history pins it or a tree held here
   names it as the commit that produced it, and the upstream still serves it by hash.** A filled test,
   for one, names in its `_info` the commit of the tool that filled it. No ref names such a commit, so
@@ -206,8 +210,9 @@ git rev-parse '<merge>^2'                           # the ref's commit
 
 **Assess the source first, one source at a time, and propose it to the owner before importing
 anything:** what disappears if the upstream vanishes, its size, its license, its provenance, and
-what depends on it. List every ref it has, with `git ls-remote <upstream-url>`, and name the one
-the folder will hold. Never bulk import. Then, for the folder's ref and for each other ref whose
+what depends on it. List every ref it has, with `git ls-remote <upstream-url>`, say what each adds,
+name any that is not the repository's own work with the recommendation to leave it out, and name the
+one the folder will hold. Never bulk import. Then, for the folder's ref and for each other ref whose
 commit `main` does not already reach:
 
 1. Fetch the commit without its tags, `git fetch --no-tags <upstream-url> <commit>`, and confirm it
@@ -221,7 +226,7 @@ commit `main` does not already reach:
    the whole repository. A history-only merge leaves `main`'s tree as it was, so it maps nothing.
 5. Append the repository's record, `provenance/<org>/<repo>.md` (for a new repository, a new file
    and a row in `PROVENANCE.md`'s index), and its `NOTICE` record, the license read from the tree
-   itself. The record lists every ref by name and commit, and how each is kept.
+   itself. The record lists every ref by name and commit, and how each is kept or why it is not.
 6. Push only when the owner confirms, and only `main`.
 
 **An extraction is staged differently, and the difference is a trap.** `git subtree add` stages a
