@@ -663,3 +663,25 @@ etclabscore/retesteth: the commits held by hash, which no ref holds
               f20c36fc21ed32ff0f29506348ffb9dd971847c9.
   Copyright:  not stated by upstream
   Read from:  LICENSE at each commit
+
+etclabscore/etchash, and pull request 7's head held as history only
+  License:    NONE FOUND at the root. No LICENSE, COPYING, or LICENCE file
+              exists at the root of this vendored tree or at pull request 7's
+              head, and GitHub reports "license": null (checked 2026-11-11).
+              js/LICENSE, MIT ("Copyright (c) 2015 Tim Hughes"), is the same
+              blob as ethereum/ethash's, and each Go dependency vendored under
+              vendor/ carries its own. Its own sources open with license
+              headers instead, the same at master and at pull request 7's
+              head: 14 of its 22 C and C++ sources with etchash's or
+              cpp-ethereum's, which grant the GNU General Public License,
+              "either version 3 of the License, or (at your option) any later
+              version", and each of its four Go files with go-ethereum's,
+              which grants the GNU Lesser General Public License on the same
+              terms; src/libetchash/sha3.c, libkeccak-tiny, is CC0 by its
+              header. Recorded as upstream published them; no license is
+              assumed or implied on this project's behalf.
+  Copyright:  not stated at the root; the go-ethereum Authors, and in two Go
+              files also Lefteris Karapetsas and Matthew Wampler-Doty, as the
+              headers state
+  Read from:  the tree at master and at pull request 7's head; js/LICENSE; the
+              headers of its sources
