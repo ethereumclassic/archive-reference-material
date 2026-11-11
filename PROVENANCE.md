@@ -90,6 +90,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `sammy007/ether-proxy` | [`provenance/sammy007/ether-proxy.md`](provenance/sammy007/ether-proxy.md) | `sammy007/ether-proxy/` |
 | `sammy007/open-ethereum-pool` | [`provenance/sammy007/open-ethereum-pool.md`](provenance/sammy007/open-ethereum-pool.md) | `sammy007/open-ethereum-pool/` |
 | `whilei/ethash` | [`provenance/whilei/ethash.md`](provenance/whilei/ethash.md) | `whilei/ethash/` |
+| `yuriy0803/open-etc-pool-friends` | [`provenance/yuriy0803/open-etc-pool-friends.md`](provenance/yuriy0803/open-etc-pool-friends.md) | `yuriy0803/open-etc-pool-friends/` |
 | `yusufpapurcu/wmi` | [`provenance/yusufpapurcu/wmi.md`](provenance/yusufpapurcu/wmi.md) | `yusufpapurcu/wmi/` |
 
 ---
