@@ -603,10 +603,17 @@ etclabscore/retesteth
               2026-11-11). 34 of its 395 C++ sources open with
               cpp-ethereum's header, and retesteth/session/Session.cpp with
               solidity's; each grants "either version 3 of the License, or
-              (at your option) any later version". No other source opens with
-              a license header.
-  Copyright:  not stated by upstream
-  Read from:  etclabscore/retesteth/LICENSE
+              (at your option) any later version". Two CMake files open with
+              their own: cmake/EthCompilerSettings.cmake with "Copyright (c)
+              2014-2016 cpp-ethereum contributors.", and
+              cmake/Hunter/HunterGate.cmake, the gate file of the Hunter
+              package manager, with Ruslan Baratov's copyright and a
+              two-clause BSD license. No other source opens with a license
+              header.
+  Copyright:  not stated in the license file; the cpp-ethereum contributors
+              and Ruslan Baratov in the two CMake files, as their headers
+              state
+  Read from:  etclabscore/retesteth/LICENSE; the headers of its sources
 
 etclabscore/retesteth: the refs held as history only
   License:    GPL-3.0. LICENSE at each of these refs' commits is the same blob
