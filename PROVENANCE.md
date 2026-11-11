@@ -22,6 +22,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 
 | repository | record | folder at `main`'s tip |
 |---|---|---|
+| `Atrides/eth-proxy` | [`provenance/Atrides/eth-proxy.md`](provenance/Atrides/eth-proxy.md) | `Atrides/eth-proxy/` |
 | `besu-eth/besu` | [`provenance/besu-eth/besu.md`](provenance/besu-eth/besu.md) | `besu-eth/besu-etc/` |
 | `cyberpoolorg/go-etchash` | [`provenance/cyberpoolorg/go-etchash.md`](provenance/cyberpoolorg/go-etchash.md) | `cyberpoolorg/go-etchash/` |
 | `ETCCooperative/etc-nix` | [`provenance/ETCCooperative/etc-nix.md`](provenance/ETCCooperative/etc-nix.md) | `ETCCooperative/etc-nix/`, `ETCCooperative/etc-nix-coregeth-src-proxyvendor/` |
