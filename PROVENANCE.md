@@ -32,6 +32,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `etclabscore/core-geth` | [`provenance/etclabscore/core-geth.md`](provenance/etclabscore/core-geth.md) | `etclabscore/core-geth/` |
 | `etclabscore/core-pool` | [`provenance/etclabscore/core-pool.md`](provenance/etclabscore/core-pool.md) | `etclabscore/core-pool/` |
 | `etclabscore/core-pool-interface` | [`provenance/etclabscore/core-pool-interface.md`](provenance/etclabscore/core-pool-interface.md) | `etclabscore/core-pool-interface/` |
+| `etclabscore/cpp-etchash` | [`provenance/etclabscore/cpp-etchash.md`](provenance/etclabscore/cpp-etchash.md) | `etclabscore/cpp-etchash/` |
 | `etclabscore/eserialize` | [`provenance/etclabscore/eserialize.md`](provenance/etclabscore/eserialize.md) | `etclabscore/eserialize/` |
 | `etclabscore/etchash` | [`provenance/etclabscore/etchash.md`](provenance/etclabscore/etchash.md) | `etclabscore/etchash/` |
 | `etclabscore/ethereum-json-rpc-specification` | [`provenance/etclabscore/ethereum-json-rpc-specification.md`](provenance/etclabscore/ethereum-json-rpc-specification.md) | `etclabscore/ethereum-json-rpc-specification/` |

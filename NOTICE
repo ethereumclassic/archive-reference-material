@@ -685,3 +685,20 @@ etclabscore/etchash, and pull request 7's head held as history only
               headers state
   Read from:  the tree at master and at pull request 7's head; js/LICENSE; the
               headers of its sources
+
+etclabscore/cpp-etchash, and its refs held as history only
+  License:    Apache-2.0. LICENSE at each ref's commit is the same blob as
+              etclabscore/cpp-etchash/LICENSE,
+              d645695673349e3947e8e5ae42332d0ac3164cd7, and its own sources'
+              headers name Pawel Bylica and say "Licensed under the Apache
+              License, Version 2.0." Code from other projects keeps its own
+              headers: cmake/cable/HunterGate.cmake, the gate file of the
+              Hunter package manager, Ruslan Baratov's copyright and a
+              two-clause BSD license; under test/fuzzing/, the Keccak
+              implementations of libkeccak-tiny, CC0, and of RHash, Aleksey
+              Kravchenko's copyright and a permissive notice; and at branch
+              keccak_experiments, Keccak code of OpenSSL's and of CRYPTOGAMS'.
+  Copyright:  Pawel Bylica, as the headers state; not stated in the license
+              file
+  Read from:  etclabscore/cpp-etchash/LICENSE; LICENSE at each ref's commit;
+              the headers of its sources
