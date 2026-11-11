@@ -702,3 +702,24 @@ etclabscore/cpp-etchash, and its refs held as history only
               file
   Read from:  etclabscore/cpp-etchash/LICENSE; LICENSE at each ref's commit;
               the headers of its sources
+
+etclabscore/ethminer, and its refs held as history only
+  License:    GPL-3.0-or-later. LICENSE is the text of the GNU General Public
+              License, version 3, the same blob at master and at each ref held
+              as history but tag v0.13.0.dev1, and
+              libethash-cl/kernels/LICENSE, beside the OpenCL kernels, is that
+              license's text again. 23 of its 57 C, C++, CUDA and OpenCL
+              sources carry ethminer's header, which grants "either version 3
+              of the License, or (at your option) any later version". Code
+              from other projects keeps its own headers: the OpenCL kernel,
+              from zawawa's Gateless Gate Sharp, makes the same grant,
+              libhwmon's NVML wrapper is under the "new" 3-clause BSD license,
+              and libethash-cl/CL/cl2.hpp carries the Khronos Group's notice.
+              At tag v0.13.0.dev1's commit, of 2018-01-05, LICENSE is MIT
+              instead ("Copyright (c) 2015 <copyright holders>"), and
+              GPLV3_LICENSE beside it is the same blob as LICENSE at master.
+  Copyright:  not stated in the license file; "Copyright 2018 ethminer
+              Authors." in the header of libdevcore/Common.h
+  Read from:  etclabscore/ethminer/LICENSE and libethash-cl/kernels/LICENSE;
+              LICENSE at each ref's commit, and GPLV3_LICENSE at tag
+              v0.13.0.dev1's; the headers of its sources
