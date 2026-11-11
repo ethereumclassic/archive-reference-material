@@ -861,3 +861,24 @@ whilei/ethash, and its branch fix/organization held as history only
               headers state
   Read from:  the tree at master and at fix/organization; js/LICENSE; the
               headers of its sources
+
+etclabscore/ethash-old, and its branch fix/namespace-md held as history only
+  License:    NONE FOUND at the root. No LICENSE, COPYING, or LICENCE file
+              exists at the root of this vendored tree, and GitHub reports
+              "license": null (checked 2026-11-11). js/LICENSE, MIT
+              ("Copyright (c) 2015 Tim Hughes"), is the same blob as
+              ethereum/ethash's. Its own sources open with license headers
+              instead, the same at master and at fix/namespace-md: 14 of its
+              22 C and C++ sources with ethash's or cpp-ethereum's, which
+              grant the GNU General Public License, "either version 3 of the
+              License, or (at your option) any later version", and four of its
+              five Go files with go-ethereum's, which grants the GNU Lesser
+              General Public License on the same terms; src/libethash/sha3.c,
+              libkeccak-tiny, is CC0 by its header. Recorded as upstream
+              published them; no license is assumed or implied on this
+              project's behalf.
+  Copyright:  not stated at the root; the go-ethereum Authors, and in two Go
+              files also Lefteris Karapetsas and Matthew Wampler-Doty, as the
+              headers state
+  Read from:  the tree at master and at fix/namespace-md; js/LICENSE; the
+              headers of its sources

@@ -36,6 +36,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `etclabscore/cpp-etchash` | [`provenance/etclabscore/cpp-etchash.md`](provenance/etclabscore/cpp-etchash.md) | `etclabscore/cpp-etchash/` |
 | `etclabscore/eserialize` | [`provenance/etclabscore/eserialize.md`](provenance/etclabscore/eserialize.md) | `etclabscore/eserialize/` |
 | `etclabscore/etchash` | [`provenance/etclabscore/etchash.md`](provenance/etclabscore/etchash.md) | `etclabscore/etchash/` |
+| `etclabscore/ethash-old` | [`provenance/etclabscore/ethash-old.md`](provenance/etclabscore/ethash-old.md) | `etclabscore/ethash-old/` |
 | `etclabscore/ethereum-json-rpc-specification` | [`provenance/etclabscore/ethereum-json-rpc-specification.md`](provenance/etclabscore/ethereum-json-rpc-specification.md) | `etclabscore/ethereum-json-rpc-specification/` |
 | `etclabscore/ethminer` | [`provenance/etclabscore/ethminer.md`](provenance/etclabscore/ethminer.md) | `etclabscore/ethminer/` |
 | `etclabscore/eth-x-chainspec` | [`provenance/etclabscore/eth-x-chainspec.md`](provenance/etclabscore/eth-x-chainspec.md) | `etclabscore/eth-x-chainspec/` |
