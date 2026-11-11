@@ -73,6 +73,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `meowsbits/51-percent-docs` | [`provenance/meowsbits/51-percent-docs.md`](provenance/meowsbits/51-percent-docs.md) | `meowsbits/51-percent-docs/` |
 | `meowsbits/canhaz.net` | [`provenance/meowsbits/canhaz.net.md`](provenance/meowsbits/canhaz.net.md) | `meowsbits/canhaz.net/` |
 | `meowsbits/eserialize-cli` | [`provenance/meowsbits/eserialize-cli.md`](provenance/meowsbits/eserialize-cli.md) | `meowsbits/eserialize-cli/` |
+| `meowsbits/etc-stratum` | [`provenance/meowsbits/etc-stratum.md`](provenance/meowsbits/etc-stratum.md) | `meowsbits/etc-stratum/` |
 | `meowsbits/go-miner-sim` | [`provenance/meowsbits/go-miner-sim.md`](provenance/meowsbits/go-miner-sim.md) | `meowsbits/go-miner-sim/` |
 | `meowsbits/mini-etc-network` | [`provenance/meowsbits/mini-etc-network.md`](provenance/meowsbits/mini-etc-network.md) | `meowsbits/mini-etc-network/` |
 | `meowsbits/x-client-tests-project` | [`provenance/meowsbits/x-client-tests-project.md`](provenance/meowsbits/x-client-tests-project.md) | `meowsbits/x-client-tests-project/` |
