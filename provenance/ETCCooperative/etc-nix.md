@@ -66,3 +66,36 @@ of the repository at another state. Upstream still serves it, as the head of pul
 Swept for blobs over 100 MiB across the whole history before landing: **0**, and none over 100 KiB,
 so the sweep was calibrated at 10 KiB, which returns 9. The largest blob in the history is
 `pkgs/eth-netstats/package-lock.json` at 73.2 KiB.
+
+## Refs the upstream removed, kept 2026-11-12
+
+**Eight states of `main` and three of `coregeth-src-proxyvendor` that force pushes took off them,
+and one branch the upstream deleted, all removed between 2026-07-25 and 2026-09-17, kept as history
+only** (`AGENTS.md`, "Layout"). Their commits are dated 2026-07-25 to 2026-09-17, all on or before
+2026-09-17, the state this entry holds. Copies of this repository fetched from the upstream before
+the removals hold each one; each commit was fetched from GitHub by its hash and kept with the tree
+and parents its API reports. The table gives each one's removal, a deletion or a force push; each
+merge's message says what its ref held, and the merges run in order of history size.
+
+**Not kept: one removed commit, past the state of 2026-09-17 this entry holds** (`AGENTS.md`,
+"Layout"): a state of `feat/sync-check`, removed 2026-10-26, its commits dated 2026-09-25. The table
+lists it.
+
+| ref | commit | removed upstream | how it is kept |
+|---|---|---|---|
+| `refs/heads/coregeth-src-proxyvendor` | `c265b4b65840fc1d8d11b6dff0764c1af3e4fa93` | 2026-08-14, force push | history-only merge |
+| `refs/heads/coregeth-src-proxyvendor` | `e67f5c609c0fd1b499b7758df2856bfbbb78145c` | 2026-08-14, force push | history-only merge |
+| `refs/heads/coregeth-src-proxyvendor` | `e9c7b9345c15823b8a8d441dcc8c35aad2a1d1d3` | 2026-08-14, force push | history-only merge |
+| `refs/heads/docs/deploying-a-node` | `7331b77b6671f042c2b8069a5a3e1aaa4ed8536f` | 2026-09-17, deleted | history-only merge |
+| `refs/heads/feat/sync-check` | `852693e02acd1d3a2c157a0269eb491cd258ee19` | 2026-10-26, force push | not kept: past the boundary |
+| `refs/heads/main` | `1f89cd8a5e98182a17cdd0f21bf14f8769054631` | 2026-07-25, force push | history-only merge |
+| `refs/heads/main` | `4d1898afa883ddfb310890c179e7ea9eea870ab3` | 2026-07-25, force push | history-only merge |
+| `refs/heads/main` | `8a01342990e9f1928166876bb03359c2af7dbfc4` | 2026-07-25, force push | history-only merge |
+| `refs/heads/main` | `a8a08861485bc63787b12aed6dffb533c9826e47` | 2026-07-25, force push | history-only merge |
+| `refs/heads/main` | `f92d51f425a12ba31a8ddedccd0485d6114455b6` | 2026-07-25, force push | history-only merge |
+| `refs/heads/main` | `3927ac451f5d5b44a83a18185ffb260d7fc86211` | 2026-07-26, force push | history-only merge |
+| `refs/heads/main` | `d5561ce69ffa2a344f846f153a038070c7295955` | 2026-07-26, force push | history-only merge |
+| `refs/heads/main` | `d7ddb9da5cd777b28f93dc57596460fd68159eea` | 2026-07-26, force push | history-only merge |
+
+Swept for blobs over 100 MiB across the history the merges add before landing: **0**. The largest
+blob they add is `assets/grafana/dashboards/Geth-Cancun-InfluxDB.json` at 1.0 MiB.
