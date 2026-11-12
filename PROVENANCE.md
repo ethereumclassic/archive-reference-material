@@ -349,3 +349,27 @@ their upstreams before the removals, hold every commit kept; GitHub still served
 and each was kept with the tree and parents its API reports. Each record lists the refs it keeps and
 the removed commits past its boundary it leaves out, and `ETCCooperative/nethermind-etc-plugin`'s
 gives a deleted signed tag kept as its commit, with the tag object quoted whole.
+
+---
+
+# SputnikVM, ETCDEV's virtual machine, and what was built around it — kept 2026-11-12
+
+**SputnikVM, the Rust Ethereum virtual machine ETCDEV built for this chain, held whole with the
+crates and tools around it**: etcommon, the crates of Ethereum's common structures it builds on; its
+C and Go bindings, whose Go package Classic Geth imports; svmdev, a development node built on it,
+with a web interface; and a callback wrapper. They are filed under `ETCDEVTeam`, where they are now;
+most began in `ethereumproject`, and each record says what GitHub returns at that address. The
+commits its kept refs pin as their test gitlink are all in `ETCDEVTeam/tests`' `develop`, held with
+the test corpora; that record lists them.
+
+**Its forks are held beside it**: ETC Labs' of 2018 and 2019, `etclabscore/sputnikvm`, `evm-rs`,
+`ethereum-rs` and `evm-ffi`, and `ethereumproject`'s of 2019, which carry the name `evm`: `evm-rs`,
+`evm-ffi` and `evm-dev`. A fork whose default branch adds at most a few commits to another entry's
+history is held as history only, with no folder (`AGENTS.md`, "Layout"), and its record says how
+each of its refs is kept. `ethereumproject/evm-dev-web` serves one commit, which
+`ETCDEVTeam/sputnikvm-dev-web/` holds, and has no record of its own; that folder's record names it.
+
+**Not held:** `rust-ethereum/evm` and `rust-ethereum/ethereum`, which GitHub lists as the upstreams
+of two of ETC Labs' forks, are live. `etclabscore/evm_llvm`, an EVM target for LLVM, and its
+documentation, `etclabscore/evm_llvm_docs`, are left out: its history is LLVM's own, and nearly none
+of it is Ethereum Classic material.

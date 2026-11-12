@@ -24,9 +24,13 @@ EXTCODEHASH (EIP-1052), net-metered SSTORE gas (EIP-1283) and the shift opcodes 
 Mike Lubinets, 2018-10-10 to 2018-11-08. Those 68 files are what is extracted here; the rest of its tree
 is the Foundation's, which this archive holds in `ethereum/tests`' history.
 
-**`develop` holds both commits SputnikVM's test gitlinks pin.** `jsontests/res/files/eth` points at
-`9a81012b85`, `develop` itself, in `ETCDEVTeam/sputnikvm` and `etclabscore/sputnikvm`, and at
-`96a2c9270a`, in `develop`'s history, in `etclabscore/evm-rs`.
+**`develop` holds every commit the SputnikVM repositories pin as their test gitlink.** Read at the
+tip of every ref this archive keeps of `ETCDEVTeam/sputnikvm`, `etclabscore/sputnikvm`,
+`ethereumproject/evm-rs` and `etclabscore/evm-rs` (2026-11-12), `jsontests/res/files/eth` points at
+one of five commits: `9a81012b85`, `develop` itself, at both SputnikVM `master` branches;
+`96a2c9270a`, in `develop`'s history, at `ethereumproject/evm-rs`'s `master` and every ref of
+`etclabscore/evm-rs`; and `691680aa7f`, `30eae9f6bd` and `406888baf2`, also in `develop`'s history,
+at older refs.
 
 ### Every ref, read 2026-11-10
 
