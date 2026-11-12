@@ -71,6 +71,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `ethereum-mining/ethminer` | [`provenance/ethereum-mining/ethminer.md`](provenance/ethereum-mining/ethminer.md) | `ethereum-mining/ethminer/` |
 | `ethereumproject/ecip1017test` | [`provenance/ethereumproject/ecip1017test.md`](provenance/ethereumproject/ecip1017test.md) | `ethereumproject/ecip1017test/` |
 | `ethereumproject/ethash` | [`provenance/ethereumproject/ethash.md`](provenance/ethereumproject/ethash.md) | `ethereumproject/ethash/` |
+| `ethereumproject/evm-rs` | [`provenance/ethereumproject/evm-rs.md`](provenance/ethereumproject/evm-rs.md) | `ethereumproject/evm-rs/` |
 | `ethereumproject/go-ethereum` | [`provenance/ethereumproject/go-ethereum.md`](provenance/ethereumproject/go-ethereum.md) | `ethereumproject/go-ethereum/` |
 | `ethereumproject/parity` | [`provenance/ethereumproject/parity.md`](provenance/ethereumproject/parity.md) | `ethereumproject/parity/` |
 | `ethereumproject/tests` | [`provenance/ethereumproject/tests.md`](provenance/ethereumproject/tests.md) | `ethereumproject/tests/` |

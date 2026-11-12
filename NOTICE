@@ -1111,3 +1111,14 @@ etclabscore/sputnikvm, held as history only
   Copyright:  not stated in LICENSE; AUTHORS is ETCDEVTeam/sputnikvm's
   Read from:  LICENSE and AUTHORS at each of the two commits; the headers of
               the source files they hold in versions the folder does not
+
+ethereumproject/evm-rs, and its refs held as history only
+  License:    Apache-2.0. LICENSE is the same blob as
+              ETCDEVTeam/sputnikvm/LICENSE, 8dada3edaf50, at master and at
+              each ref held as history. Its crates' manifests declare
+              "Apache-2.0", but for jsontests-derive's, which declares "MIT".
+              None of master's 55 Rust sources opens with a license header.
+              GitHub reports "license": apache-2.0 (checked 2026-11-12).
+  Copyright:  not stated in LICENSE; AUTHORS is ETCDEVTeam/sputnikvm's
+  Read from:  ethereumproject/evm-rs/LICENSE and AUTHORS; LICENSE at each
+              ref's commit; the headers of its sources
