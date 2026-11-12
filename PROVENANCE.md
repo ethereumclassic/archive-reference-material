@@ -322,3 +322,16 @@ proposed for it, and the ProgPoW code Ethereum Classic's Ethash libraries carrie
 adding an empty README, and is not held either. Forks of these pools that add nothing, or adapt a
 pool to another coin, are not held. Refs left out of an entry are listed in its record, with the
 reason.
+
+---
+
+# Refs three entries' upstreams removed, kept from copies — kept 2026-11-12
+
+**Branches and tags the upstreams of `etclabscore/core-geth`, `ETCCooperative/etc-nix` and
+`ETCCooperative/nethermind-etc-plugin` deleted, and states of branches force pushes took off them,
+kept as history only within the boundary each entry is frozen at** (`AGENTS.md`, "Layout"). The
+removals kept ran from 2026-01-23 to 2026-09-24. Copies of the three repositories, fetched from
+their upstreams before the removals, hold every commit kept; GitHub still served each by its hash,
+and each was kept with the tree and parents its API reports. Each record lists the refs it keeps and
+the removed commits past its boundary it leaves out, and `ETCCooperative/nethermind-etc-plugin`'s
+gives a deleted signed tag kept as its commit, with the tag object quoted whole.
