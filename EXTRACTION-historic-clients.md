@@ -49,11 +49,10 @@ choosing it.
 
 ## Why these matter more than their age suggests
 
-**They are independent implementations of the upgrades no current generator can address.**
-
-Ethereum Classic's Die Hard, Gotham and Defuse Difficulty Bomb have no fork name in the
-production client's test tables, so no fixture can be generated for them today. The rules
-themselves are implemented, but in one client, in one language.
+**They are independent implementations of this chain's early upgrades.** The production client
+implements Die Hard, Gotham and the Defuse Difficulty Bomb, and from its `v1.13.0` its test tables
+name them, so fixtures can be filled for them. A fixture filled by one client shows what that client
+does, not that it is right.
 
 Parity implemented the same rules in Rust, independently, and its chain specification agrees with
 the production client on every activation point. Verified 2026-08-21:
@@ -68,8 +67,7 @@ the production client on every activation point. Verified 2026-08-21:
 | Atlantis's state-clearing rules | agree | agree |
 
 Two implementations, two languages, two teams, arriving at the same schedule. **That is a second
-oracle for the upgrades that currently have none**, and it is the strongest evidence available
-for them, because the living client is otherwise alone.
+oracle for these upgrades**, against which a fixture the production client fills can be checked.
 
 The pause window is the sharpest of these. One implementation states it as a start and an end;
 the other as a start and a duration. They describe the same window, which is agreement that
