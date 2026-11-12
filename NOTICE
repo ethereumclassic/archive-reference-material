@@ -1060,3 +1060,23 @@ ETCCooperative/nethermind-etc-plugin: removed refs, held as history only
               Solutions Limited" in 50 and "Ethereum Classic Community" in 47
   Read from:  LICENSE at each of these commits; the SPDX headers of the source
               files they hold in versions the folder does not
+
+ETCDEVTeam/etcommon-rs, and its refs held as history only
+  License:    Apache-2.0. LICENSE is the text of the Apache License, version
+              2.0, the same blob as etclabscore/jade-rs/LICENSE, 8dada3edaf50,
+              at master and at each ref held as history. Its crates' manifests
+              declare "Apache-2.0", but for rlp's, which declares
+              "MIT/Apache-2.0", beside rlp/LICENSE-APACHE2 and
+              rlp/LICENSE-MIT. 15 of master's 48 Rust sources, in rlp/ and
+              bigint/, carry Parity Technologies' header, which grants the
+              Apache License, version 2.0, or the MIT license, at the user's
+              option, two of them under "Copyright 2017 ETC Dev Team" as well;
+              the other 33 open with no license header. bigint's integer
+              module notes code derived from Andrew Poelstra's Rust Bitcoin
+              Library, which its author dedicated to the public domain. GitHub
+              reports "license": apache-2.0 (checked 2026-11-12).
+  Copyright:  not stated in LICENSE; rlp/LICENSE-MIT: "Copyright (c) 2015-2017
+              Parity Technologies"
+  Read from:  ETCDEVTeam/etcommon-rs/LICENSE, rlp/LICENSE-APACHE2 and
+              rlp/LICENSE-MIT; LICENSE at each ref's commit; the headers of
+              its sources

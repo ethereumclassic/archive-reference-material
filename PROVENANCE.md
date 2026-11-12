@@ -28,6 +28,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `ETCCooperative/etc-nix` | [`provenance/ETCCooperative/etc-nix.md`](provenance/ETCCooperative/etc-nix.md) | `ETCCooperative/etc-nix/`, `ETCCooperative/etc-nix-coregeth-src-proxyvendor/` |
 | `ETCCooperative/nethermind-etc-plugin` | [`provenance/ETCCooperative/nethermind-etc-plugin.md`](provenance/ETCCooperative/nethermind-etc-plugin.md) | `ETCCooperative/nethermind-etc-plugin/` |
 | `ETCDEVTeam/ecip1041test` | [`provenance/ETCDEVTeam/ecip1041test.md`](provenance/ETCDEVTeam/ecip1041test.md) | `ETCDEVTeam/ecip1041test/` |
+| `ETCDEVTeam/etcommon-rs` | [`provenance/ETCDEVTeam/etcommon-rs.md`](provenance/ETCDEVTeam/etcommon-rs.md) | `ETCDEVTeam/etcommon-rs/` |
 | `ETCDEVTeam/tests` | [`provenance/ETCDEVTeam/tests.md`](provenance/ETCDEVTeam/tests.md) | `ETCDEVTeam/tests/`, an extraction |
 | `etclabscore/ancient-store-s3` | [`provenance/etclabscore/ancient-store-s3.md`](provenance/etclabscore/ancient-store-s3.md) | `etclabscore/ancient-store-s3/` |
 | `etclabscore/classic-geth-supervisor.sh` | [`provenance/etclabscore/classic-geth-supervisor.sh.md`](provenance/etclabscore/classic-geth-supervisor.sh.md) | `etclabscore/classic-geth-supervisor.sh/` |
