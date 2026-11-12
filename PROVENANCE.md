@@ -102,6 +102,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `multi-geth/multi-geth` | [`provenance/multi-geth/multi-geth.md`](provenance/multi-geth/multi-geth.md) | `multi-geth/multi-geth/` |
 | `multi-geth/tests` | [`provenance/multi-geth/tests.md`](provenance/multi-geth/tests.md) | `multi-geth/tests/` |
 | `openethereum/parity-ethereum` | [`provenance/openethereum/parity-ethereum.md`](provenance/openethereum/parity-ethereum.md) | `openethereum/parity-ethereum/`, `openethereum/parity-ethereum-dao/` |
+| `open-rpc/meta-schema` | [`provenance/open-rpc/meta-schema.md`](provenance/open-rpc/meta-schema.md) | `open-rpc/meta-schema/` |
 | `sammy007/ether-proxy` | [`provenance/sammy007/ether-proxy.md`](provenance/sammy007/ether-proxy.md) | `sammy007/ether-proxy/` |
 | `sammy007/open-ethereum-pool` | [`provenance/sammy007/open-ethereum-pool.md`](provenance/sammy007/open-ethereum-pool.md) | `sammy007/open-ethereum-pool/` |
 | `whilei/ethash` | [`provenance/whilei/ethash.md`](provenance/whilei/ethash.md) | `whilei/ethash/` |
