@@ -30,6 +30,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `ETCDEVTeam/ecip1041test` | [`provenance/ETCDEVTeam/ecip1041test.md`](provenance/ETCDEVTeam/ecip1041test.md) | `ETCDEVTeam/ecip1041test/` |
 | `ETCDEVTeam/etcommon-rs` | [`provenance/ETCDEVTeam/etcommon-rs.md`](provenance/ETCDEVTeam/etcommon-rs.md) | `ETCDEVTeam/etcommon-rs/` |
 | `ETCDEVTeam/sputnikvm` | [`provenance/ETCDEVTeam/sputnikvm.md`](provenance/ETCDEVTeam/sputnikvm.md) | `ETCDEVTeam/sputnikvm/` |
+| `ETCDEVTeam/sputnikvm-callback` | [`provenance/ETCDEVTeam/sputnikvm-callback.md`](provenance/ETCDEVTeam/sputnikvm-callback.md) | `ETCDEVTeam/sputnikvm-callback/` |
 | `ETCDEVTeam/sputnikvm-dev` | [`provenance/ETCDEVTeam/sputnikvm-dev.md`](provenance/ETCDEVTeam/sputnikvm-dev.md) | `ETCDEVTeam/sputnikvm-dev/` |
 | `ETCDEVTeam/sputnikvm-dev-web` | [`provenance/ETCDEVTeam/sputnikvm-dev-web.md`](provenance/ETCDEVTeam/sputnikvm-dev-web.md) | `ETCDEVTeam/sputnikvm-dev-web/` |
 | `ETCDEVTeam/sputnikvm-ffi` | [`provenance/ETCDEVTeam/sputnikvm-ffi.md`](provenance/ETCDEVTeam/sputnikvm-ffi.md) | `ETCDEVTeam/sputnikvm-ffi/` |
