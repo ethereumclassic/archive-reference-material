@@ -75,6 +75,16 @@ GitHub generates, not history, and is not kept.
   carries a `history-only-named-by` trailer instead, for each tree that names it: the commit that tree
   holds, as `<org>/<repo>@<commit>`, and the field that names it. A pinned or named commit that no
   source serves any more is listed in the repository's record, with where it was looked for.
+- **In three entries, a ref the upstream removed is kept the same way: `etclabscore/core-geth`,
+  `ETCCooperative/etc-nix` and `ETCCooperative/nethermind-etc-plugin`.** A branch or tag their
+  upstreams deleted, or a state of a branch a force push took off it, is kept as a history-only
+  merge of its commit, within the boundary the entry is frozen at (below), where a copy fetched from
+  the upstream before the removal holds it. The commit is fetched from GitHub by its hash and kept
+  only if its tree and parents equal what the upstream's API reports, or, where GitHub no longer
+  serves it, read from that copy; git checks each object's hash as it arrives either way. That
+  merge's message carries `history-only-repository`, `history-only-ref`, naming the ref as the
+  upstream had it, `history-only-commit`, and `history-only-removed`, the date the upstream removed
+  it. The record lists each one kept, and each removed commit left out, with the reason.
 - **A tag is kept as its commit, and no tag object is kept here.** The repository's record gives
   each tag's object ID, and quotes an annotated tag's object as text, which `git hash-object -t tag`
   turns back into the same object ID.

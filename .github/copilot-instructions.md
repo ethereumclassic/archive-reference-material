@@ -47,6 +47,13 @@ repository, is held frozen at the commit its successor was created from.
   upstream's API reports, never rebuilt from API data or a tarball, and named by
   `history-only-pin` or `history-only-named-by` trailers in place of
   `history-only-ref`.
+- In `etclabscore/core-geth`, `ETCCooperative/etc-nix` and
+  `ETCCooperative/nethermind-etc-plugin`, a branch or tag the upstream deleted, or
+  a state of a branch a force push took off it, is kept the same way within the
+  entry's boundary, where a copy fetched before the removal holds it: fetched from
+  GitHub by its hash and checked against the upstream's API, or read from that
+  copy where GitHub no longer serves it, and named by a `history-only-removed`
+  trailer beside `history-only-ref`.
 - What predates the rule stays as it is: an entry recorded before 2026-10-28 can
   lack refs, and `openethereum/parity-ethereum-dao/`,
   `etclabscore/tests-etcversion_filled/` and
