@@ -60,6 +60,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `etclabscore/signatory` | [`provenance/etclabscore/signatory.md`](provenance/etclabscore/signatory.md) | `etclabscore/signatory/` |
 | `etclabscore/signatory-core` | [`provenance/etclabscore/signatory-core.md`](provenance/etclabscore/signatory-core.md) | `etclabscore/signatory-core/` |
 | `etclabscore/sig.tools` | [`provenance/etclabscore/sig.tools.md`](provenance/etclabscore/sig.tools.md) | `etclabscore/sig.tools/` |
+| `etclabscore/sputnikvm` | [`provenance/etclabscore/sputnikvm.md`](provenance/etclabscore/sputnikvm.md) | none: history only |
 | `etclabscore/tests` | [`provenance/etclabscore/tests.md`](provenance/etclabscore/tests.md) | `etclabscore/tests/`, `etclabscore/tests-etcversion_filled/` |
 | `etclabscore/tests-etc` | [`provenance/etclabscore/tests-etc.md`](provenance/etclabscore/tests-etc.md) | `etclabscore/tests-etc/` |
 | `eth-classic/etchash` | [`provenance/eth-classic/etchash.md`](provenance/eth-classic/etchash.md) | `eth-classic/etchash/` |
