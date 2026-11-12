@@ -282,3 +282,43 @@ as its second parent and keeps its first parent's tree. Each repository's record
 its refs by name and commit, and says how each is kept:
 [`provenance/etclabscore/tests.md`](provenance/etclabscore/tests.md) and
 [`provenance/etclabscore/tests-etc.md`](provenance/etclabscore/tests-etc.md).
+
+---
+
+# Ethereum Classic's own tests and test tools — kept 2026-11-10 and 2026-11-11
+
+**Tests of this chain's own rules, held unedited, with the tools that ran and filled them.**
+`ETCDEVTeam/ecip1041test` and `ethereumproject/ecip1017test` are this chain's own testing tools for
+the difficulty bomb's removal and the monetary policy's eras. `etclabscore/legacytests` is the
+legacy suite both `etclabscore/tests` folders pin. `etclabscore/retesteth` is the tool that runs the
+tests against a client and fills them through its t8ntool, with the Ethereum Classic client
+configurations its fork adds, and the commits of it that the filled tests held here name as their
+filler.
+
+**Two extractions keep the parts of the Foundation's test repositories that test rules this chain
+shares**: the Ethash and difficulty trees of `ethereum/tests`, with its EIP trees, which upstream
+has since removed, and the VM tests ETCDEV added in `ETCDEVTeam/tests`. Each organization's
+`EXTRACTION.md` says what is held and at which commit; each record lists its repository's refs.
+
+---
+
+# Proof of work: Ethash, Etchash, and the software that mines with them — kept 2026-11-11
+
+**The software this chain is mined with, and the repositories it descends from, held whole.**
+Ethash's reference implementation, `ethereum/ethash`, and the copies and forks of it this chain's
+organizations and developers kept; Etchash, ECIP-1099's change to Ethash, in Go, C and C++, with the
+notice of its activation; the miners built on them; the open-ethereum-pool line of mining pools,
+from `sammy007/open-ethereum-pool` through ETC Labs' pools to later forks for this chain, with a
+stratum server and the two mining proxies that pool's README lists; and, from before Ethash,
+`ethereum/mining`, a 2014 prototype.
+
+**`ethereum/ethash`, `ethereum-mining/ethminer` and `sammy007/open-ethereum-pool`, the originals
+most of these forks descend from, are held beside them**, so the original authors' work is on record
+and each fork's own changes can be read against what it started from.
+
+**Deliberately excluded:** `ifdefelse/ProgPOW`. This chain never activated ProgPoW, which ECIP-1070
+proposed for it, and the ProgPoW code Ethereum Classic's Ethash libraries carried is held in them,
+`etclabscore/cpp-etchash` and `iquidus/ethash` among them. `ethereum/cpp-ethash` is one commit
+adding an empty README, and is not held either. Forks of these pools that add nothing, or adapt a
+pool to another coin, are not held. Refs left out of an entry are listed in its record, with the
+reason.
