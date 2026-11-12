@@ -130,8 +130,8 @@ Three groups, and the reason differs by group:
 - **`etclabscore/`**: that organization is scheduled for deprecation, so its Ethereum
   Classic-specific repositories are the clearest instance of the test.
 - **`iquidus/`**: the author of ECIP-1099. The Etchash implementation work lives in that
-  account's **forks**, not in the upstreams they were forked from, so vendoring the upstream
-  would preserve the wrong thing.
+  account's **forks**, not in the upstreams they were forked from, so vendoring only the
+  upstream would preserve the wrong thing.
 - **`meowsbits/`**: the author of ECIP-1100. **Eight of the vendored trees across these groups
   ship no license file at all**, and several carry zero forks upstream; GitHub preserves a
   deleted repository's forks, so a zero-fork personal repository has nothing to survive it.
@@ -210,8 +210,8 @@ equal the checksum database's for the same versions, and both controls change th
 ### Depending on this repository instead of an upstream
 
 A client pinning one of these modules can keep building if the upstream disappears, by pointing a
-`replace` at this repository at the pinned commit's pseudo-version. The WMI fork, recorded in the
-next section, works the same way:
+`replace` at this repository at the pinned commit's pseudo-version. The WMI fork,
+`yusufpapurcu/wmi`, works the same way:
 
 ```
 replace github.com/etclabscore/go-openrpc-reflect v0.0.37 => github.com/ethereumclassic/archive-reference-material v0.0.0-20220829134241-ba5a99fa846d
@@ -237,7 +237,9 @@ Verified 2026-09-21 with go1.26.6, from a copy of this repository holding `main`
 pseudo-version resolves to its pinned commit and produces the lines above, and a program importing
 what the production client imports builds for Linux and Windows inside that client's module graph
 with the three `replace` lines in place. **The cost is the layout's**: resolving a pseudo-version
-directly from this repository fetches every entry's history, not the module alone.
+directly from this repository fetches every entry's history, not the module alone, unless a branch
+points at the pinned commit. `AGENTS.md`, "Branches that serve a client", says how those branches
+are kept and how to list them.
 
 ---
 
@@ -245,8 +247,8 @@ directly from this repository fetches every entry's history, not the module alon
 
 **Two repositories, whole, with history, each frozen at the last state its merge history places in
 the `ETCCooperative` organization.** Its GitHub profile names the ETC Cooperative, which funded
-Core-Geth development from January 2022 and was in maintenance mode by early 2025, as recorded under
-`etclabscore/core-geth/` above. Both repositories have left it: on 2026-10-27, GitHub redirected
+Core-Geth development from January 2022 and was in maintenance mode by early 2025, as the record of
+`etclabscore/core-geth` sets out. Both repositories have left it: on 2026-10-27, GitHub redirected
 `ETCCooperative/nethermind-etc-plugin` to `nethermindEtc/nethermind-etc-plugin` and
 `ETCCooperative/etc-nix` to `classix-dev/etc-nix`. These entries hold the organization's record of
 the two, not their continuation under other owners.
@@ -268,8 +270,8 @@ established either way.
 **Where the commits came from.** Each ref was fetched by its hash. The commits held by a clone of
 each repository, last fetched from the organization on 2026-08-26, came from that clone; the later
 ones came from each repository's current address. Every branch and tag of each clone is reachable
-from the refs below, so the commits it held are the same objects, by hash, as the ones the new
-owners serve.
+from the refs each record lists, so the commits it held are the same objects, by hash, as the ones
+the new owners serve.
 
 # Every other ref of `etclabscore/tests` and `etclabscore/tests-etc` — kept 2026-10-28
 

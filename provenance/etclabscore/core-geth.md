@@ -45,9 +45,10 @@ boundary resolve here, and none of the 7 whose commits are not, `v1.12.21`, `v1.
 | license | see NOTICE |
 | tree | `29bf8ae0e7b759e68f6af107647f6ffcfcb27015` |
 
-The client that carried this chain after multi-geth, and the fourth link in the lineage above. Its
-Ethereum Classic support was measured rather than assumed: 30 files match `ethereum.?classic`,
-`ETCFork` or `ClassicChainConfig` at this ref, against an `ethash` control matching 302.
+The client that carried this chain after multi-geth, and the fourth link in its lineage, after
+Classic Geth, Parity and multi-geth. Its Ethereum Classic support was measured rather than assumed:
+30 files match `ethereum.?classic`, `ETCFork` or `ClassicChainConfig` at this ref, against an
+`ethash` control matching 302.
 
 **This ref is NOT a release, and the tree says so.** `params/version.go` reads `1.12.21-unstable`,
 six months of development past `v1.12.20` (2024-06-10), which is the last release this history
@@ -56,7 +57,7 @@ of them is reachable here. Do not read the vendored tree as any published versio
 version number off it.
 
 **Shares root commit `5db3335dc` with `multi-geth/multi-geth`, and here that IS shared lineage**:
-the multi-geth entry above already records the two as one client line under two names, so the
+`multi-geth/multi-geth`'s record already gives the two as one client line under two names, so the
 standard independence check reports a shared root and is right to. Classic Geth,
 `ethereumproject/go-ethereum`, carries the same root, as every go-ethereum descendant does.
 A second shared root, `68ccbefc9`, is NOT lineage at all: it is the early JavaScript library's
