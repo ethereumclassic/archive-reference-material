@@ -228,7 +228,8 @@ commit `main` does not already reach:
    the whole repository. A history-only merge leaves `main`'s tree as it was, so it maps nothing.
 5. Append the repository's record, `provenance/<org>/<repo>.md` (for a new repository, a new file
    and a row in `PROVENANCE.md`'s index), and its `NOTICE` record, the license read from the tree
-   itself. The record lists every ref by name and commit, and how each is kept or why it is not.
+   itself: its license files and the headers of its own sources. The record lists every ref by name
+   and commit, and how each is kept or why it is not.
 6. Push only when the owner confirms, and only `main`.
 
 **An extraction is staged differently, and the difference is a trap.** `git subtree add` stages a
@@ -344,7 +345,10 @@ everything held here was already public upstream.
 ("The freeze rule"). It does **not** relicense anything vendored. `NOTICE`
 inventories every vendored and extracted tree's actual upstream license, read from that tree's own
 license file, for a history-only ref from its license file at the ref's commit, or for an
-extraction from its upstream's license file at the extraction ref. Several
+extraction from its upstream's license file at the extraction ref. Beside the license file, an
+entry records what the headers of the tree's own sources grant, and that code taken from other
+projects keeps its own; it says that no source opens with a license header only once every source
+has been read for one. Several
 entries ship **no license file at all**, `ethereumproject/tests` among them, and their upstreams
 report `license: null`. That is recorded as a fact about what upstream published, not corrected or
 assumed here. Do not add a license to such a tree, and do not infer one from a sibling entry.

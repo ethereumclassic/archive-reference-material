@@ -103,7 +103,8 @@ run `git subtree add` without `--squash` for the folder's ref and
 `git merge -s ours --no-ff` for each other ref `main` does not already reach,
 verify by tree hash, map any gitlinks the folder brings in `.gitmodules`, and add
 its record under `provenance/` (with an index row in `PROVENANCE.md` for a new
-repository) and its `NOTICE` record.
+repository) and its `NOTICE` record: the license files and the headers of the
+tree's own sources.
 
 An extraction is staged with `git add`, which silently drops any file an ignore
 pattern matches. Verify an extraction against its source in both directions
@@ -166,7 +167,10 @@ protects it. Adding an entry still pushes only `main`.
 
 `LICENSE` (Apache-2.0) covers only this repository's own authored material.
 Every vendored tree keeps its upstream's license, or its lack of one, and `NOTICE`
-inventories them. Never add, change or recommend changing a `LICENSE`.
+inventories them, with what the headers of each tree's own sources grant; code
+taken from other projects keeps its own. An entry says that no source opens with a
+license header only once every source has been read for one. Never add, change or
+recommend changing a `LICENSE`.
 
 ## Boundaries
 
