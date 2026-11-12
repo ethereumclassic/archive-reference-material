@@ -1204,3 +1204,14 @@ ETCDEVTeam/sputnikvm-dev, and its refs held as history only
   Copyright:  not stated in LICENSE
   Read from:  ETCDEVTeam/sputnikvm-dev/LICENSE and Cargo.toml; LICENSE at each
               ref's commit; the headers of its sources
+
+ethereumproject/evm-dev, held as history only
+  License:    Apache-2.0. LICENSE at feat/jenkins-ci is the same blob as
+              ETCDEVTeam/sputnikvm/LICENSE, 8dada3edaf50, and its tree differs
+              from master's, ETCDEVTeam/sputnikvm-dev's, in a Jenkinsfile and
+              the build and test scripts under .ci/jenkins/ alone, none of
+              which opens with a license header. GitHub reports "license":
+              apache-2.0 (checked 2026-11-12).
+  Copyright:  not stated in LICENSE
+  Read from:  LICENSE at feat/jenkins-ci; the headers of its Jenkinsfile and
+              scripts
