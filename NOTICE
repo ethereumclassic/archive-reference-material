@@ -978,3 +978,27 @@ yuriy0803/open-etc-pool, and its refs held as history only
   Copyright:  not stated in the license file
   Read from:  yuriy0803/open-etc-pool/LICENSE; LICENSE at each ref's commit;
               the headers of its sources
+
+ethereum-mining/ethminer, and its refs held as history only
+  License:    GPL-3.0-or-later. LICENSE is the text of the GNU General Public
+              License, version 3, the same blob at master as
+              etclabscore/ethminer/LICENSE,
+              5055c143449e804ad42d7a78e2cfd5346740344c, and
+              libethash-cl/kernels/LICENSE, beside the OpenCL kernels, is that
+              license's text again. Of the 228 refs held as history, 177 carry
+              that LICENSE; the heads of 51 older pull requests carry the MIT
+              License instead ("Copyright (c) 2015 <copyright holders>"), with
+              GPLV3_LICENSE, the same GPL blob, beside it. 23 of master's 57
+              C, C++, CUDA and OpenCL sources carry ethminer's header, which
+              grants "either version 3 of the License, or (at your option) any
+              later version". Code from other projects keeps its own headers:
+              the OpenCL kernel, from zawawa's Gateless Gate Sharp, makes the
+              same grant, libhwmon's NVML wrapper is under the "new" 3-clause
+              BSD license, and libethash-cl/CL/cl2.hpp carries the Khronos
+              Group's notice. GitHub reports "license": gpl-3.0 (checked
+              2026-11-11).
+  Copyright:  not stated in the license file; "Copyright 2018 ethminer
+              Authors." in the header of libdevcore/Common.h
+  Read from:  ethereum-mining/ethminer/LICENSE and
+              libethash-cl/kernels/LICENSE; LICENSE at each ref's commit, and
+              GPLV3_LICENSE where LICENSE is MIT's; the headers of its sources
