@@ -44,6 +44,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `etclabscore/ethereum-json-rpc-specification` | [`provenance/etclabscore/ethereum-json-rpc-specification.md`](provenance/etclabscore/ethereum-json-rpc-specification.md) | `etclabscore/ethereum-json-rpc-specification/` |
 | `etclabscore/ethminer` | [`provenance/etclabscore/ethminer.md`](provenance/etclabscore/ethminer.md) | `etclabscore/ethminer/` |
 | `etclabscore/eth-x-chainspec` | [`provenance/etclabscore/eth-x-chainspec.md`](provenance/etclabscore/eth-x-chainspec.md) | `etclabscore/eth-x-chainspec/` |
+| `etclabscore/evm-rs` | [`provenance/etclabscore/evm-rs.md`](provenance/etclabscore/evm-rs.md) | none: history only |
 | `etclabscore/expedition` | [`provenance/etclabscore/expedition.md`](provenance/etclabscore/expedition.md) | `etclabscore/expedition/` |
 | `etclabscore/go-etchash` | [`provenance/etclabscore/go-etchash.md`](provenance/etclabscore/go-etchash.md) | `etclabscore/go-etchash/` |
 | `etclabscore/go-jsonschema-walk` | [`provenance/etclabscore/go-jsonschema-walk.md`](provenance/etclabscore/go-jsonschema-walk.md) | `etclabscore/go-jsonschema-walk/` |
