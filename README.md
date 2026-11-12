@@ -6,10 +6,11 @@ relabeled by this repository.** It is the historical record, and its value is th
 what upstream published. The documents that describe it, this one among them, are kept current.
 
 Most entries are whole upstream repositories. Each is merged under `<org>/<repo>/` at one ref,
-without squashing, and its other refs are merged as history only, so every upstream commit keeps
-its original hash and stays reachable from `main`. Where only part of a repository is Ethereum
-Classic material, or the material was never a repository, the entry is an extraction instead,
-recorded with the commit or revision it came from. `AGENTS.md` sets out each form.
+without squashing, and its other refs are merged as history only, so every upstream commit keeps its
+original hash and stays reachable from `main`. A fork that adds only a few commits to another
+entry's history can be held as history only, with no folder. Where only part of a repository is
+Ethereum Classic material, or the material was never a repository, the entry is an extraction
+instead, recorded with the commit or revision it came from. `AGENTS.md` sets out each form.
 
 **`PROVENANCE.md` indexes every repository held here**, and each one's record,
 `provenance/<org>/<repo>.md`, gives its refs, dates and known defects. Read the record before using

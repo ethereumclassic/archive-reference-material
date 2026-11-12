@@ -4,9 +4,10 @@ Every corpus here is copied and held by this repository because losing its upstr
 something Ethereum Classic depends on. Each group below states its own ground.
 
 **Each entry takes one of the forms `AGENTS.md`'s "Layout" sets, chosen by what would be lost if the
-upstream vanished tomorrow:** a full vendor, the whole repository with every ref; part of a repository,
-extracted beside the history of its source commit; or an extraction of named files that are not a
-repository. `EXTRACTION-historic-clients.md` and each `<org>/EXTRACTION.md` record the extractions.
+upstream vanished tomorrow:** a full vendor, the whole repository with every ref; a fork held as
+history only, every ref of it merged and no folder; part of a repository, extracted beside the
+history of its source commit; or an extraction of named files that are not a repository.
+`EXTRACTION-historic-clients.md` and each `<org>/EXTRACTION.md` record the extractions.
 
 **How the tables are measured.** `contents` counts the entries of the tree at the frozen ref,
 gitlinks included, and sums the sizes of its blobs; `commits` counts the history reachable from

@@ -56,6 +56,12 @@ GitHub generates, not history, and is not kept.
   ref.
 - **A ref whose commit `main` already reaches gets no merge of its own:** one in the history of a ref
   already kept, or at the same commit as another ref.
+- **A fork can be held as history only, with no folder, on the owner's word for that fork,** in
+  place of the first form above. It fits a fork whose default branch is almost wholly held through
+  another entry, adding at most a few commits of its own, such as a notice that it moved, a rename
+  or a release. Every ref of it that `main` does not already reach is then a history-only merge, and
+  none is a folder. Its record opens by saying it has no folder, and its row in `PROVENANCE.md`'s
+  index reads `none: history only`.
 - **A ref that is not the repository's own work is left out, on the owner's word** (2026-11-10). Every
   ref is reviewed before an import. One that adds nothing of the repository's subject, such as a pull
   request from an account with no other part in the project adding a stock template, is named to the
@@ -224,15 +230,18 @@ git rev-parse '<merge>^2'                           # the ref's commit
 anything:** what disappears if the upstream vanishes, its size, its license, its provenance, and
 what depends on it. List every ref it has, with `git ls-remote <upstream-url>`, say what each adds,
 name any that is not the repository's own work with the recommendation to leave it out, and name the
-one the folder will hold. Never bulk import. Then, for the folder's ref and for each other ref whose
-commit `main` does not already reach:
+one the folder will hold, or propose holding a fork as history only, with no folder ("Layout").
+Never bulk import. Then, for the folder's ref and for each other ref whose commit `main` does not
+already reach:
 
 1. Fetch the commit without its tags, `git fetch --no-tags <upstream-url> <commit>`, and confirm it
    against the upstream's own `git ls-remote`: the tip of a named ref, or an ancestor of one.
 2. Check blob sizes across its whole history, calibrated, as below.
 3. The folder: `git subtree add -P <org>/<repo> -m "<message>" <commit>`, never with `--squash`.
    Each other ref: `git merge -s ours --no-ff -m "<message>" <commit>`, with any ref in another's
-   history merged before that one, so each keeps a merge of its own. Verify each as above.
+   history merged before that one, so each keeps a merge of its own. A fork held as history only
+   has no folder, and each of its refs that `main` does not reach is merged this way. Verify each
+   as above.
 4. Map every gitlink the folder's tree carries in `.gitmodules`, with the URL read from the tree's
    own `.gitmodules`; `git submodule status` must exit 0 afterward. One unmapped gitlink fails it for
    the whole repository. A history-only merge leaves `main`'s tree as it was, so it maps nothing.
