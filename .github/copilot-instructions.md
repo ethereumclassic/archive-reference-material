@@ -10,10 +10,11 @@ either file changes, change both, and keep them from contradicting each other.
 Preserved copies of material Ethereum Classic depends on, or would lose if an
 upstream disappeared: the clients that carried the chain, whole and with full git
 history, the test corpora of their eras, the proof-of-work software it mines with,
-the tooling built for it, and the Go modules its production client builds against.
-`README.md`, `PROVENANCE.md` and `EXTRACTION-historic-clients.md` carry the
-postures, and each repository's record, `provenance/<org>/<repo>.md`, its refs and
-known defects; read them before using anything here.
+the virtual machine ETCDEV wrote for its clients, the tooling built for it, and
+the Go modules its production client builds against. `README.md`, `PROVENANCE.md`
+and `EXTRACTION-historic-clients.md` carry the postures, and each repository's
+record, `provenance/<org>/<repo>.md`, its refs and known defects; read them before
+using anything here.
 
 **This is an archive, not a fork.** Nothing held here is maintained, modernized,
 reformatted or corrected. It is not an archive of the `ethereumclassic`

@@ -47,6 +47,14 @@ and C++, with the research behind it; the miners built on them; the open-ethereu
 mining pools and its Ethereum Classic forks, stratum servers and mining proxies; and, from before
 Ethash, a 2014 prototype of the proof of work.
 
+### SputnikVM
+
+The virtual machine ETCDEV wrote in Rust for this chain's clients, whole and with history, and what
+was built around it: SputnikVM itself, with its patches for the chains it ran on; etcommon, the
+crates of Ethereum's common structures it builds on; its C and Go bindings, whose Go package Classic
+Geth imports; a development node built on it, with a web interface; a callback wrapper; and the
+forks that carried it on at ETC Labs and under the name `evm`.
+
 ### Tooling
 
 What was built around the clients: JSON-RPC and OpenRPC specifications and the tools that generate

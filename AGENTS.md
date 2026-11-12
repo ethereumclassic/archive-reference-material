@@ -1,18 +1,18 @@
 # archive-reference-material: contributor guide
 
 Reference material archived for Ethereum Classic: the clients that carried the chain, the test
-corpora of their eras, the proof-of-work software it mines with, the tooling built for it, and the
-modules its production client builds against. **It is not an archive of the `ethereumclassic`
-organization's own repositories.** Those live in their own repositories and stay out of this one
-until one is actually deprecated.
+corpora of their eras, the proof-of-work software it mines with, the virtual machine ETCDEV wrote
+for its clients, the tooling built for it, and the modules its production client builds against.
+**It is not an archive of the `ethereumclassic` organization's own repositories.** Those live in
+their own repositories and stay out of this one until one is actually deprecated.
 
 ## What this repository is
 
 The clients that carried Ethereum Classic, whole and with full git history, the test corpora of
-those eras, and the proof-of-work software, tooling and Go modules around them; `README.md`
-describes each section. It exists because this chain has had core-dev churn (Classic Geth, then
-Parity, then multi-geth, then core-geth), so its clients ARE the record of its eras. Ethereum has
-had one client present throughout and needs no such record; this chain does.
+those eras, and the proof-of-work software, virtual machine, tooling and Go modules around them;
+`README.md` describes each section. It exists because this chain has had core-dev churn (Classic
+Geth, then Parity, then multi-geth, then core-geth), so its clients ARE the record of its eras.
+Ethereum has had one client present throughout and needs no such record; this chain does.
 
 **Read `README.md`, `PROVENANCE.md` and `EXTRACTION-historic-clients.md` first, and the record of
 any repository you work on, `provenance/<org>/<repo>.md`, which `PROVENANCE.md` indexes.** They
