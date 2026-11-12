@@ -172,3 +172,83 @@ Swept for blobs over 100 MiB across the whole grafted history before landing: **
 calibrated at 1 MiB first, which returns 135. The largest blob in the history is
 `tests/files/VMTests/vmInputLimits.json` at 60.3 MiB.
 
+## Refs the upstream removed, kept 2026-11-12
+
+**59 branches the upstream deleted between 2026-09-15 and 2026-09-16, kept as history only**
+(`AGENTS.md`, "Layout"). Their commits are dated 2020-03-23 to 2024-08-19, all before the handoff
+commit of 2024-12-16 this entry is frozen at. Copies of this repository fetched from the upstream
+before the removals hold each one; each commit was fetched from GitHub by its hash and kept with the
+tree and parents its API reports. The table gives each one's removal, a deletion or a force push;
+each merge's message says what its ref held, and the merges run in order of history size.
+
+**Not kept: three removed commits, past the handoff commit this entry is frozen at** (`AGENTS.md`,
+"Layout"): one of `github_action_update` and two of `release/v1.12.21`, removed 2025-01-22 to
+2026-03-18, their commits dated 2025-01-20 to 2026-03-18. The table lists each.
+
+| ref | commit | removed upstream | how it is kept |
+|---|---|---|---|
+| `refs/heads/debug/eip161-storage-block-export` | `5085da7a789a963d893244da13deec87cba95200` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/debug/eip161-storage-handling` | `7b9b8f189d693b8fc41e839f5d7cb1e3608cb33d` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/dev/dagchecksums` | `02112153c8b4c197e10ad92f9f6c28f3f3e3b3ac` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/dev/rewards` | `4a03d0dc6289b2909c9cb13b266143a91a457d35` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/dev/ubiq` | `7038c2cc193ec1e15bdb11a821cf47418ffa98f7` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/docs/_tutorial-add-network` | `251b307a57cbc7822f5fda152a88f6632cee7931` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/docs/mining` | `5190e77461ec495392b6515436674832bed4ab34` | 2026-09-16, deleted | history-only merge |
+| `refs/heads/evmc-v10` | `da6c7e04bb09c070d2375ae4cf8565249f424eef` | 2026-09-16, deleted | history-only merge |
+| `refs/heads/evmc-v10-develop` | `edf4e1e22ce35161dcf046a7ef479758f04da4dd` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/evmc-v10-isaac` | `cc0f1b9d7dd68623d8beb4966fda24bbfd22a2c5` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/feat/amess` | `ab20e2c173531acd7b8dc959538d08f8bf1abbf6` | 2026-09-16, deleted | history-only merge |
+| `refs/heads/feat/badblock-eth-967398` | `991fce87598e2f49d9455488161ed06a4cd59b92` | 2026-09-16, deleted | history-only merge |
+| `refs/heads/feat/docs` | `af515dc0c47d74c6e6987683c706d997482eb744` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/feat/ecip1100-force-enable` | `29fac732170ad0c8189850b9851ec8a9d5a444ca` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/feat/ecip1100-safetycutoff-configs` | `9910b109380e22e377345b89bee4eadaaeea1ca7` | 2026-09-16, deleted | history-only merge |
+| `refs/heads/feat/eip-3436-clique-block-priority-rules` | `fb66d090a18e81a95be871a3ac3221e72e7c12e6` | 2026-09-16, deleted | history-only merge |
+| `refs/heads/feat/eip-3436-clique-block-priority-rules-dev` | `b0b2c23f5b27e942e5f05f41926cbe408a5af53b` | 2026-09-16, deleted | history-only merge |
+| `refs/heads/feat/eth-subscribe-newsideblocks-pr` | `85e4d0b644e4ec692d199899dd6e4e34c41ff36c` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/feat/frozen-remote` | `cafdcc1e4662e4e24f17f3981e1fc510897a13c0` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/feat/ipc-chmod` | `09f55a8d32378348e272cf9076f25d52c74d47aa` | 2026-09-16, deleted | history-only merge |
+| `refs/heads/feat/mess-classic-activation` | `7e9ca26c10382e35efd6d6b7194f5f1f29e7affa` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/feat/mess-polybigint` | `47a6aac6da44600e82a2d971aa8ec6ac86c88214` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/feat/rename-stop-start-rpc-api-methods` | `3ecb621dbd95b27d8eb949af41c18de3c4be22a6` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/feat/state-test-case-tx-load` | `3979fc07dc5e40e397148475f3478d9ebf361c64` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/fix-bugs-re-retesteth` | `d46f85a36df45eb8a9b90da5e308e1c188477bf0` | 2026-09-16, deleted | history-only merge |
+| `refs/heads/fix-genesis-writer` | `05a1a5af6d32a98e8719192630ac3a968443fd57` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/fix/appendancient-out-of-order` | `ba25e7cb694f30bcdd344819eaf6e403ca702b8b` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/fix/appendancient-out-of-order-dev` | `5be155b97ed070c59181fc7bfa32a0dda613e597` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/fix/parity-js-tracer` | `b2fe28a7756eec5cbf07431ad4a59951e945a351` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/fix/sync-test-race-af` | `5e018a53cc81b82a81a89f0e7c88073705d7907c` | 2026-09-16, deleted | history-only merge |
+| `refs/heads/frozen_remote` | `685132e050e946bd0f4fd48f5fb8a75831cc0622` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/github_action_update` | `0c79cc3068752f7e1e3a7fea23a951148e879972` | 2025-01-22, deleted | not kept: past the boundary |
+| `refs/heads/investigate/peering` | `ec42a299c839fee6a367db86b4183f5661ebce64` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/keccak_mining-rebase-047f1129f3` | `eec8dd87764a9cdf40de3ff97028eb1221cf42b3` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/keccak_mining-rebase-047f1129f3-chris` | `52d4a1036d7da64e531809acb18ba2782e727588` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/merge/foundation-release/1.10.1-resolved-stateDiff-openrpc-isaac2` | `54c0567ff597ec5eef1cfca49b2f359ae347ba8b` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/merge/foundation-release/1.10.12-tracer` | `75fe03de3b5a923078867b9bd97a3a6dbdff78c7` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/merge/foundation-release/1.10.15-dirty` | `3fcce1c13ab1c2dd549c8a1c92c8c4aba1e16121` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/merge/foundation-release/1.10.15-isaac` | `291c2b13e9eda26d49475d9b88b94897f5bea40a` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/merge/foundation-release/1.10.16` | `4884d530fad478b5a6b401789830ad4865d9183e` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/merge/foundation-release/1.10.21-tests-generate-etchash-mordor` | `60d9ccc8c6e0bcd037309ef5bf04121345b3ea87` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/merge/foundation-release/1.10.21-tests-generate-etchash-mordor-pr` | `9060eaa2a5f4a507ba6f78239c290f6758acc20d` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/merge/foundation-release/1.10.8-ia` | `71ea6aa79e1706fe9f0e83aa41aa39662176fdfc` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/merge/foundation-release/1.13.15-fix-race-in-dialscheduler` | `6425c0fcc11989696aeecf82f8f41f1b4c3ae169` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/merge/foundation-release/1.13.15-fix-race-in-dialscheduler-foundation-master-p2p` | `a7337166a66211f1f3d1e9b7b8dfa6004ad2d65b` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/merge/foundation-release/1.13.5-with-checkpoint` | `82d59e04cb3f620448e4bb61bd4996aae6202b50` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/merge/foundation-release/v1.14` | `36c82ce3bc44ed461352a5291ff81ac06c2a50e0` | 2026-09-16, deleted | history-only merge |
+| `refs/heads/next` | `bfd220c4016dde3779855fc69df9a14f1399cb94` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/rc/messnet-1` | `c52fc58b7543fb80eeb7aee97a8c3fbd7307c7e8` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/rc/messnet-1-ageth` | `2e3169f08c00e4e6ee17ddb64aa0bb4bdb38e9b0` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/rc/messnet-3` | `95c2be772cf2c9294a534e0c828a4b08c1ba80f1` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/rc/messnet-4` | `24b97a535034b0f17f3588f9fbe9cae69dbfe4d3` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/rc/messnet-5` | `c7218c84c8c9dfc75c235f8119a77637b1472cda` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/rc/messnet-6` | `2bd673101bc99e321ab1e4544b4c5bad783a2d55` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/release/1.12-rc1` | `c63ab48c2eb28f9bea3312a393a02a281406c3b9` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/release/1.12-rc2` | `e8a8487b0074ddb24064c1a026410849c7cf451a` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/release/v1.12.21` | `29a44c77b9a59150a98ea174fec1fd2ebdb142a5` | 2026-03-18, force push | not kept: past the boundary |
+| `refs/heads/release/v1.12.21` | `5695e171ba02cc3a3e3bcc8a7c488335efc15e1b` | 2026-03-18, force push | not kept: past the boundary |
+| `refs/heads/test/merge/foundation-release/1.13.15-fix-race-in-dialscheduler-eth67` | `bb69c6cf435b1e81b7ed5fcb6f5587e87d3abe30` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/tests/generate-mystique-push-test-txs` | `75b3c034c6419b00a643a0ce9f9d5ea9667854b4` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/tests/generate-mystique2` | `733ae3233394f12dee79b472742014170324c112` | 2026-09-15, deleted | history-only merge |
+| `refs/heads/update-evmc-ci` | `b1bc5a78326753a9d96748cff21647312642d591` | 2026-09-15, deleted | history-only merge |
+
+Swept for blobs over 100 MiB across the history the merges add before landing: **0**. The largest
+blob they add is `make.out` at 33.8 MiB.
