@@ -30,6 +30,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `ETCDEVTeam/ecip1041test` | [`provenance/ETCDEVTeam/ecip1041test.md`](provenance/ETCDEVTeam/ecip1041test.md) | `ETCDEVTeam/ecip1041test/` |
 | `ETCDEVTeam/etcommon-rs` | [`provenance/ETCDEVTeam/etcommon-rs.md`](provenance/ETCDEVTeam/etcommon-rs.md) | `ETCDEVTeam/etcommon-rs/` |
 | `ETCDEVTeam/sputnikvm` | [`provenance/ETCDEVTeam/sputnikvm.md`](provenance/ETCDEVTeam/sputnikvm.md) | `ETCDEVTeam/sputnikvm/` |
+| `ETCDEVTeam/sputnikvm-ffi` | [`provenance/ETCDEVTeam/sputnikvm-ffi.md`](provenance/ETCDEVTeam/sputnikvm-ffi.md) | `ETCDEVTeam/sputnikvm-ffi/` |
 | `ETCDEVTeam/tests` | [`provenance/ETCDEVTeam/tests.md`](provenance/ETCDEVTeam/tests.md) | `ETCDEVTeam/tests/`, an extraction |
 | `etclabscore/ancient-store-s3` | [`provenance/etclabscore/ancient-store-s3.md`](provenance/etclabscore/ancient-store-s3.md) | `etclabscore/ancient-store-s3/` |
 | `etclabscore/classic-geth-supervisor.sh` | [`provenance/etclabscore/classic-geth-supervisor.sh.md`](provenance/etclabscore/classic-geth-supervisor.sh.md) | `etclabscore/classic-geth-supervisor.sh/` |
