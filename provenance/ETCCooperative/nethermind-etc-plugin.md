@@ -61,3 +61,107 @@ Swept for blobs over 100 MiB across the whole history before landing: **0**, and
 the sweep was calibrated at 10 KiB, which returns 13. The largest blob in the history is
 `chainspecs/classic.json` at 847.0 KiB.
 
+## Refs the upstream removed, kept 2026-11-12
+
+**29 states of nine branches, 18 of them `main`'s, that force pushes took off them, seven branches
+the upstream deleted, and three tags it deleted, all removed between 2026-01-23 and 2026-09-24, kept
+as history only** (`AGENTS.md`, "Layout"). Their commits are dated 2026-01-23 to 2026-09-24, all on
+or before 2026-09-24, the state this entry holds. Copies of this repository fetched from the
+upstream before the removals hold each one; each commit was fetched from GitHub by its hash and kept
+with the tree and parents its API reports. The table gives each one's removal, a deletion or a force
+push; each merge's message says what its ref held, and the merges run in order of history size.
+
+**Not kept: 14 removed commits, past the state of 2026-09-24 this entry holds** (`AGENTS.md`,
+"Layout"): four of `auto-update/nethermind-2.2.0`, one of `fix/cancel-local-mining`, three of
+`fix/mess-reorg-check` and six of `fix/restore-plugin-lifecycle`, removed 2026-10-17 to 2026-10-19,
+their commits dated 2026-10-06 to 2026-10-19. The table lists each.
+
+| ref | commit | removed upstream | how it is kept |
+|---|---|---|---|
+| `refs/heads/auto-update/nethermind-1.36.1` | `51987261a792b0211db2d2068829bc7193da672a` | 2026-03-07, deleted | history-only merge |
+| `refs/heads/auto-update/nethermind-1.36.2` | `7900a67809fa89b87d83234e287fcf52dd408153` | 2026-04-25, deleted | history-only merge |
+| `refs/heads/auto-update/nethermind-1.37.0` | `fa6be8eb6b0e7a5c39f6ba3be812acfcc2a7b1c0` | 2026-04-24, deleted | history-only merge |
+| `refs/heads/auto-update/nethermind-1.38.0` | `7972491419355408d6f64344ba6b8075dcdb74ce` | 2026-06-02, force push | history-only merge |
+| `refs/heads/auto-update/nethermind-1.39.1` | `745affadd5fb407a28d415d2242c5c628ce0caf3` | 2026-07-16, force push | history-only merge |
+| `refs/heads/auto-update/nethermind-2.0.0` | `b211fa108a66978697c26c368a3e571e87a6a834` | 2026-09-23, force push | history-only merge |
+| `refs/heads/auto-update/nethermind-2.2.0` | `79f1c7938b6ed59aa920d079833aba35714df6ba` | 2026-10-18, force push | not kept: past the boundary |
+| `refs/heads/auto-update/nethermind-2.2.0` | `0ce63459b3fcfe4f67d2fdd52ad8609b0af7e64c` | 2026-10-19, force push | not kept: past the boundary |
+| `refs/heads/auto-update/nethermind-2.2.0` | `4cd5d14030321b4cc6c62061166bdbcecd401d70` | 2026-10-19, force push | not kept: past the boundary |
+| `refs/heads/auto-update/nethermind-2.2.0` | `77435a313816f9f6cf39d37385cca8ad6034a610` | 2026-10-19, force push | not kept: past the boundary |
+| `refs/heads/bootnodes-and-dns-alignment` | `982b1250b4bd1cbaeb1e63e7a320bc02b1f2cd3b` | 2026-09-23, force push | history-only merge |
+| `refs/heads/ci/auto-update-integration-test` | `5d79623746067ffd4088d2111279edc20cddd63e` | 2026-09-24, force push | history-only merge |
+| `refs/heads/ci/auto-update-integration-test` | `af7b8850b8b84b5e968511aa36ce1a441fbe8782` | 2026-09-24, force push | history-only merge |
+| `refs/heads/ci/auto-update-integration-test` | `d4f7d25daf17181ecd10d0276a43d601e61e7e38` | 2026-09-24, force push | history-only merge |
+| `refs/heads/ci/prerelease-and-notify` | `e2a3a58e3da7c97f9623003c0119f5a92ea4b454` | 2026-07-08, force push | history-only merge |
+| `refs/heads/ci/sync-shared-deps` | `789e64f24487cae046d20ba644f6381114d29a68` | 2026-07-16, deleted | history-only merge |
+| `refs/heads/claude/debug-failed-action-02AzI` | `1636b14e38a59ca477f0b4e21b3bf68429f82954` | 2026-05-13, deleted | history-only merge |
+| `refs/heads/fix/auto-update-workflow-bugs` | `587228100b3e7785134e70b83231ecfe9bff42f4` | 2026-04-24, deleted | history-only merge |
+| `refs/heads/fix/cancel-local-mining` | `2861f8f51c843c94d7ec3fae22f8c5167820c7bb` | 2026-10-19, force push | not kept: past the boundary |
+| `refs/heads/fix/integration-test-use-upstream-nethermind` | `8f8f325668bab5676a47e2ed12b2edc3fdc9b2bf` | 2026-04-24, deleted | history-only merge |
+| `refs/heads/fix/mess-reorg-check` | `790938b47da63d107638fd0df6bd4bb06febcac3` | 2026-10-18, force push | not kept: past the boundary |
+| `refs/heads/fix/mess-reorg-check` | `f13732df5c38b6e7c864fb80593b2f95846241f4` | 2026-10-18, force push | not kept: past the boundary |
+| `refs/heads/fix/mess-reorg-check` | `f45f2ef2cdf054b040e0cdfab0c220488f77b55e` | 2026-10-19, force push | not kept: past the boundary |
+| `refs/heads/fix/restore-plugin-lifecycle` | `47c99586c1cddbf8851cccbc83c39cae300116e8` | 2026-10-17, force push | not kept: past the boundary |
+| `refs/heads/fix/restore-plugin-lifecycle` | `9f50b22c7cb9aa24bfd8bac68c0f89636875caf5` | 2026-10-17, force push | not kept: past the boundary |
+| `refs/heads/fix/restore-plugin-lifecycle` | `aa98b3795b495f9e47aff58e2cb4a3e70c16aa9e` | 2026-10-17, force push | not kept: past the boundary |
+| `refs/heads/fix/restore-plugin-lifecycle` | `ec1bbd6ed5074e0cfd321659de74815fdda4c691` | 2026-10-17, force push | not kept: past the boundary |
+| `refs/heads/fix/restore-plugin-lifecycle` | `d95151dc95bbcc9601afb0dd3061df466e61f65e` | 2026-10-18, force push | not kept: past the boundary |
+| `refs/heads/fix/restore-plugin-lifecycle` | `f3db25e1e65976e771c387ad2e5dd7a054acaf29` | 2026-10-18, force push | not kept: past the boundary |
+| `refs/heads/fix/snap-sync-pivot` | `6861474451fef1cba80bdf9176d880023d467805` | 2026-09-24, force push | history-only merge |
+| `refs/heads/fix/snap-sync-pivot` | `dcc572793eb308a3d0bfb9bd613a42b800e7b440` | 2026-09-24, force push | history-only merge |
+| `refs/heads/force-seal-validation` | `224627716bf4f70f326c73a878e8525273db36cd` | 2026-07-06, force push | history-only merge |
+| `refs/heads/main` | `16752789a8c02140821e6db70a9269349265c9c4` | 2026-01-23, force push | history-only merge |
+| `refs/heads/main` | `2eaa52c54680f246ea4d2979b0841de366298ba4` | 2026-01-23, force push; also as `refs/tags/v1.36.0.0`, 2026-01-23, deleted | history-only merge |
+| `refs/heads/main` | `983f06be78d47ea907a6bc93492bd98cac864175` | 2026-01-23, force push | history-only merge |
+| `refs/heads/main` | `5c8eca503756af1c298d6b45f1643761ddec86a2` | 2026-01-24, force push; also as `refs/tags/v1.36.0.0`, 2026-01-24, deleted | history-only merge |
+| `refs/heads/main` | `bd1db2cd5d82db337aa8aed7c81bd3b046af16ca` | 2026-01-24, force push; also as `refs/tags/v1.36.0.0`, 2026-01-24, deleted | history-only merge |
+| `refs/heads/main` | `21c8eea7ac034d7d82219a1b4c556a6e81af9d76` | 2026-01-26, force push; also as `refs/tags/v1.36.0.0`, 2026-02-02, deleted | history-only merge |
+| `refs/heads/main` | `0868cc22cbab007d92c5b6a862c945c810ac998f` | 2026-02-02, force push | history-only merge |
+| `refs/heads/main` | `67af9513eb1ed1041b1f063a60eaa158b07aba59` | 2026-02-02, force push | history-only merge |
+| `refs/heads/main` | `1a194ceed5293bbb0bf46b940672cff5ac81898f` | 2026-02-17, force push | history-only merge |
+| `refs/heads/main` | `64a1e62ebb2b5b911fe4a4b898441fc7fb38b112` | 2026-02-17, force push | history-only merge |
+| `refs/heads/main` | `817e0874f48237931c4704417f2173bf7931d24b` | 2026-02-17, force push | history-only merge |
+| `refs/heads/main` | `923b9d1ee4260b51cddeea047a13aa960d5fdda5` | 2026-02-17, force push | history-only merge |
+| `refs/heads/main` | `9a4bb53546b042d3dbe822c288c152c88f443e19` | 2026-02-17, force push | history-only merge |
+| `refs/heads/main` | `f33441b244c10b5197dd6e9df1842b49cc508d40` | 2026-03-07, force push | history-only merge |
+| `refs/heads/main` | `d9619f268a9fdd9f86acce4a0efcee617100830b` | 2026-04-24, force push | history-only merge |
+| `refs/heads/main` | `74da1079710556c985dc9d13fe490e0deb9d2d23` | 2026-04-25, force push | history-only merge |
+| `refs/heads/main` | `9e1b5fd7c9e7f780c54979867efe85b2cbe8e266` | 2026-04-25, force push | history-only merge |
+| `refs/heads/main` | `b7d47c35dbc18fd59348100d62595cf3f2b61fc8` | 2026-05-15, force push | history-only merge |
+| `refs/tags/v1.36.0.0` | `7c7bfd9c7579fadc8e6bd3ae94556889e44be98a` | 2026-02-02, deleted | as its commit, `0868cc22cb`, held by the merge of `refs/heads/main` at `0868cc22cb` (the same commit) |
+| `refs/tags/v1.37.1.0` | `28dc498734b3313e458db988972f54d51448404b` | 2026-04-29, deleted | history-only merge |
+| `refs/tags/v1.37.2.0` | `600b1d8099d00863781e13ad6c5d02a4f9b707b4` | 2026-05-07, deleted; also as `refs/heads/main`, 2026-05-13, force push | history-only merge |
+
+**The deleted tag.** No tag object is kept here; the tag is kept as its commit. Its object, as text:
+with its final newline it is the whole object, and `git hash-object -t tag` reads it back as the
+object ID given.
+
+`v1.36.0.0`, object `7c7bfd9c7579fadc8e6bd3ae94556889e44be98a`:
+
+````
+object 0868cc22cbab007d92c5b6a862c945c810ac998f
+type commit
+tag v1.36.0.0
+tagger Diego López León <dieguitoll@gmail.com> 1770043424 -0300
+
+Nethermind ETC Plugin v1.36.0.0
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAABCgAdFiEE+rRyFrHL+PpaGcjaFoiRDsYwCmAFAmmAuCAACgkQFoiRDsYw
+CmB7xhAAoMloipEMCFOJQxyREHi18xXdD8e7N7HWas8inLe+GtPJOnMM6VxEEXh2
+a3aYrf65Xy9pIQh8kMDlThi9R9PJbYZb2+TS6wYE3fIIJ2Er8SgLgrnLMQU4V2ot
+jXYCpDebQkkSrBeYjbr87lrSJTEGZPDJL8jQvR8h+u7lvhLH/aLW+Rl3ufVsTGZs
+FNIbabDpwhzc3LHDULB4VVtZaa8VetNTvaY+VL5lXwFvB+125AHa+UQzYzqQZ3OU
+DxVDphZ30VqpQCa+hMiqjfM4cDiYwNxqczDbz31oIs0w+rhVaEhMysowtFJhUKoo
+H2RzVNZxuSqIqOY/lar9+sEVFHuLEXpOyMnZsXP7if2bFfcZqNYbtdCESJh/ZQ45
+sWWBWkzbhUXS6DUWoXsdEQO+Ni1H56sUus/L8tjmNda4fFP9BHeBHzcVZP/96iwT
+JQNQsNCSlzw9oOGiri1n6t7pkuEiwjqAjfPJNr0JOwSetwZT/W+eWOxYm3Sdb8mv
+3aR/FNNK3K2H2g/5KTQBAFt2LKE8uoWw2nlH1HuV1tBVkJRSU+bBqRiC6v42KiWt
+Ss80ls6yHZjM1Yt6ELgEw2xWdcqGl6ze+pl3sP1/RRddzfzvSuaVZCQ8KCnxumhq
+vOO7+azFxlQPijLEThVfXK47hDao0wXIHl66vV8ZyanzheO8wEk=
+=4Agl
+-----END PGP SIGNATURE-----
+````
+
+Swept for blobs over 100 MiB across the history the merges add before landing: **0**. The largest
+blob they add is `.github/workflows/auto-update.yml` at 17.7 KiB.
