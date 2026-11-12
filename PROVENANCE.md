@@ -42,6 +42,7 @@ vendored several repositories at once, and this index, which gains a row for eac
 | `etclabscore/ethash` | [`provenance/etclabscore/ethash.md`](provenance/etclabscore/ethash.md) | `etclabscore/ethash/` |
 | `etclabscore/ethash-old` | [`provenance/etclabscore/ethash-old.md`](provenance/etclabscore/ethash-old.md) | `etclabscore/ethash-old/` |
 | `etclabscore/ethereum-json-rpc-specification` | [`provenance/etclabscore/ethereum-json-rpc-specification.md`](provenance/etclabscore/ethereum-json-rpc-specification.md) | `etclabscore/ethereum-json-rpc-specification/` |
+| `etclabscore/ethereum-rs` | [`provenance/etclabscore/ethereum-rs.md`](provenance/etclabscore/ethereum-rs.md) | `etclabscore/ethereum-rs/` |
 | `etclabscore/ethminer` | [`provenance/etclabscore/ethminer.md`](provenance/etclabscore/ethminer.md) | `etclabscore/ethminer/` |
 | `etclabscore/eth-x-chainspec` | [`provenance/etclabscore/eth-x-chainspec.md`](provenance/etclabscore/eth-x-chainspec.md) | `etclabscore/eth-x-chainspec/` |
 | `etclabscore/evm-rs` | [`provenance/etclabscore/evm-rs.md`](provenance/etclabscore/evm-rs.md) | none: history only |
