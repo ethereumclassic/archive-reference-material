@@ -374,3 +374,32 @@ each of its refs is kept. `ethereumproject/evm-dev-web` serves one commit, which
 of two of ETC Labs' forks, are live. `etclabscore/evm_llvm`, an EVM target for LLVM, and its
 documentation, `etclabscore/evm_llvm_docs`, are left out: its history is LLVM's own, and nearly none
 of it is Ethereum Classic material.
+
+---
+
+# The OpenRPC meta-schema the production client builds against — kept 2026-11-12
+
+**`open-rpc/meta-schema`, whole, with history, held on the ground the Go modules above are held on:
+a live build dependency of the production Ethereum Classic client.** `ethereumclassic/core-geth`
+requires `github.com/open-rpc/meta-schema` at `1b72ef2ea333`, the 1.13.20 release of 2020-10-29,
+directly and through `etclabscore/go-openrpc-reflect` `v0.0.37`. Its upstream deprecated the
+repository on 2026-09-21, in favor of `open-rpc/spec-types` and the OpenRPC specification. Its
+record, `provenance/open-rpc/meta-schema.md`, lists every ref it served and how each is kept.
+
+**The pinned version reproduces from this repository alone**, by the method in "Verifying a pinned
+version from this repository alone" above: its files give the hashes the checksum database records
+for the original version, `h1:CznVS40zms0Dj5he4ERo+fRPtO0qxUk8lA8Xu3ddet0=` and, for its `go.mod`,
+`h1:Ag6rSXkHIckQmjFBCweJEEt1mrTPBv8b9W4aU/NQWfI=`, and the commit before it gives a different one.
+Verified 2026-11-12 with go1.26.10. A client depending on this repository instead records:
+
+```
+replace github.com/open-rpc/meta-schema v0.0.0-20201029221707-1b72ef2ea333 => github.com/ethereumclassic/archive-reference-material v0.0.0-20201029221707-1b72ef2ea333
+```
+
+```
+github.com/ethereumclassic/archive-reference-material v0.0.0-20201029221707-1b72ef2ea333 h1:XDn0BCvLb8TAuUkbAbtpGiIR7iFMdxER6RAMMt5Dqzs=
+github.com/ethereumclassic/archive-reference-material v0.0.0-20201029221707-1b72ef2ea333/go.mod h1:Ag6rSXkHIckQmjFBCweJEEt1mrTPBv8b9W4aU/NQWfI=
+```
+
+The branch `dep-open-rpc-meta-schema-1b72ef2ea333` points at that commit, so the go command fetches
+that commit's files alone.

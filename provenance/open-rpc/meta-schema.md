@@ -553,3 +553,12 @@ The largest blob they add is `package-lock.json` at 1.1 MiB.
 ```sh
 git rev-parse 'b78c09f438^{tree}' 'HEAD:open-rpc/meta-schema'   # two identical hashes
 ```
+
+## A branch for `ethereumclassic/core-geth`, added 2026-11-12
+
+`dep-open-rpc-meta-schema-1b72ef2ea333` points at `1b72ef2ea3338e25ee4e400630aae78ecd9c8e3e`, the
+version `ethereumclassic/core-geth` pins, so that it fetches the module from this repository at
+`v0.0.0-20201029221707-1b72ef2ea333`, taking that commit's files alone. The commit is in `master`'s
+history, so in `main`'s. Its files reproduce the checksum database's two `h1:` values for that
+version, and `PROVENANCE.md` gives the `replace` and `go.sum` lines. `AGENTS.md`, "Branches that
+serve a client", says why a branch and what may not happen to it.
