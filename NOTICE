@@ -1080,3 +1080,24 @@ ETCDEVTeam/etcommon-rs, and its refs held as history only
   Read from:  ETCDEVTeam/etcommon-rs/LICENSE, rlp/LICENSE-APACHE2 and
               rlp/LICENSE-MIT; LICENSE at each ref's commit; the headers of
               its sources
+
+ETCDEVTeam/sputnikvm, and its refs held as history only
+  License:    Apache-2.0. LICENSE is the same blob as
+              ETCDEVTeam/etcommon-rs/LICENSE, 8dada3edaf50, at master and at
+              each ref held as history. Its crates' manifests declare
+              "Apache-2.0", but for jsontests-derive's, which declares "MIT".
+              None of master's 53 Rust sources opens with a license header. Of
+              the refs held as history, tag v0.2.0 carries Parity
+              Technologies' rlp crate, under the Apache License, version 2.0,
+              or the MIT license at the user's option (rlp/LICENSE-APACHE2,
+              rlp/LICENSE-MIT), and it and the heads of pull requests 24 and
+              100 carry a 256-bit integer module headed "Copyright Ethereum
+              Classic Contributors" under the Apache License, version 2.0,
+              derived from the Rust Bitcoin Library, which its author
+              dedicated to the public domain. GitHub reports "license":
+              apache-2.0 (checked 2026-11-12).
+  Copyright:  not stated in LICENSE; AUTHORS lists Stewart Mackenzie, Wei
+              Tang, Matt Brubeck, Isaac Ardis and Elaine Ou under "Individual
+              Copyright Statements"
+  Read from:  ETCDEVTeam/sputnikvm/LICENSE and AUTHORS; LICENSE at each ref's
+              commit; the headers of its sources
